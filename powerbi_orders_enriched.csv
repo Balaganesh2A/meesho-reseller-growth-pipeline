@@ -1,0 +1,901 @@
+order_id,reseller_id,category,product_name,quantity,unit_price,order_date,month,status,revenue,reseller_name,city,region,join_date
+ORD00001,RS003,Western Wear,Western Wear Item 748,1,690.03,2026-04-09,April,Returned,690.03,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00002,RS015,Kids Wear,Kids Wear Item 644,1,881.53,2026-04-18,April,Delivered,881.53,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00003,RS020,Beauty & Personal Care,Beauty & Personal Care Item 234,1,384.06,2026-04-03,April,Delivered,384.06,Pune Reseller 2,Pune,West,2026-01-23
+ORD00004,RS010,Beauty & Personal Care,Beauty & Personal Care Item 651,3,704.96,2026-04-13,April,Delivered,2114.88,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00005,RS012,Ethnic Wear,Ethnic Wear Item 664,2,789.8,2026-04-23,April,Cancelled,1579.6,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00006,RS003,Kids Wear,Kids Wear Item 277,2,360.24,2026-04-06,April,Delivered,720.48,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00007,RS021,Home & Kitchen,Home & Kitchen Item 235,1,594.31,2026-04-25,April,Returned,594.31,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00008,RS002,Home & Kitchen,Home & Kitchen Item 898,1,921.1,2026-04-30,April,Cancelled,921.1,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00009,RS023,Western Wear,Western Wear Item 147,1,971.67,2026-04-30,April,Delivered,971.67,Pune Reseller 5,Pune,West,2026-01-25
+ORD00010,RS009,Ethnic Wear,Ethnic Wear Item 920,1,1218.49,2026-04-24,April,Delivered,1218.49,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00011,RS019,Western Wear,Western Wear Item 774,4,557.35,2026-04-17,April,Delivered,2229.4,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00012,RS002,Beauty & Personal Care,Beauty & Personal Care Item 66,1,248.35,2026-04-22,April,Delivered,248.35,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00013,RS013,Western Wear,Western Wear Item 12,1,1295.32,2026-04-18,April,Cancelled,1295.32,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00014,RS022,Home & Kitchen,Home & Kitchen Item 349,1,1426.08,2026-04-09,April,Returned,1426.08,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00015,RS004,Western Wear,Western Wear Item 270,1,499.25,2026-04-24,April,Cancelled,499.25,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00016,RS017,Home & Kitchen,Home & Kitchen Item 655,1,1112.83,2026-04-21,April,Delivered,1112.83,Patna Reseller 5,Patna,East,2026-02-19
+ORD00017,RS017,Kids Wear,Kids Wear Item 945,2,348.35,2026-04-18,April,Pending,696.7,Patna Reseller 5,Patna,East,2026-02-19
+ORD00018,RS017,Beauty & Personal Care,Beauty & Personal Care Item 900,1,538.31,2026-04-04,April,Cancelled,538.31,Patna Reseller 5,Patna,East,2026-02-19
+ORD00019,RS010,Western Wear,Western Wear Item 498,2,577.83,2026-04-03,April,Delivered,1155.66,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00020,RS003,Beauty & Personal Care,Beauty & Personal Care Item 563,1,495.26,2026-04-22,April,Delivered,495.26,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00021,RS006,Western Wear,Western Wear Item 774,1,1177.81,2026-04-07,April,Cancelled,1177.81,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00022,RS023,Western Wear,Western Wear Item 922,4,645.13,2026-04-21,April,Delivered,2580.52,Pune Reseller 5,Pune,West,2026-01-25
+ORD00023,RS017,Kids Wear,Kids Wear Item 236,1,410.14,2026-04-01,April,Delivered,410.14,Patna Reseller 5,Patna,East,2026-02-19
+ORD00024,RS019,Western Wear,Western Wear Item 33,2,416.44,2026-04-08,April,Delivered,832.88,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00025,RS011,Ethnic Wear,Ethnic Wear Item 741,2,660.81,2026-04-07,April,Delivered,1321.62,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00026,RS019,Kids Wear,Kids Wear Item 100,1,406.95,2026-04-14,April,Delivered,406.95,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00027,RS022,Western Wear,Western Wear Item 670,1,751.4,2026-04-24,April,Delivered,751.4,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00028,RS021,Ethnic Wear,Ethnic Wear Item 197,1,841.88,2026-04-28,April,Delivered,841.88,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00029,RS007,Kids Wear,Kids Wear Item 946,1,340.12,2026-04-15,April,Delivered,340.12,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00030,RS003,Kids Wear,Kids Wear Item 554,2,808.88,2026-04-02,April,Delivered,1617.76,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00031,RS001,Beauty & Personal Care,Beauty & Personal Care Item 493,3,751.14,2026-04-06,April,Delivered,2253.42,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00032,RS007,Beauty & Personal Care,Beauty & Personal Care Item 272,1,735.59,2026-04-01,April,Pending,735.59,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00033,RS015,Western Wear,Western Wear Item 736,2,1010.76,2026-04-26,April,Delivered,2021.52,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00034,RS016,Ethnic Wear,Ethnic Wear Item 63,4,725.38,2026-04-19,April,Returned,2901.52,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00035,RS011,Ethnic Wear,Ethnic Wear Item 59,1,1041.6,2026-04-28,April,Delivered,1041.6,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00036,RS017,Ethnic Wear,Ethnic Wear Item 414,2,603.41,2026-04-22,April,Cancelled,1206.82,Patna Reseller 5,Patna,East,2026-02-19
+ORD00037,RS004,Beauty & Personal Care,Beauty & Personal Care Item 430,2,519.29,2026-04-02,April,Delivered,1038.58,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00038,RS022,Kids Wear,Kids Wear Item 322,4,588.81,2026-04-07,April,Delivered,2355.24,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00039,RS008,Western Wear,Western Wear Item 770,2,473.33,2026-04-15,April,Delivered,946.66,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00040,RS003,Ethnic Wear,Ethnic Wear Item 219,2,1082.28,2026-04-04,April,Delivered,2164.56,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00041,RS017,Western Wear,Western Wear Item 292,3,1235.6,2026-04-29,April,Delivered,3706.7999999999997,Patna Reseller 5,Patna,East,2026-02-19
+ORD00042,RS006,Western Wear,Western Wear Item 9,1,865.06,2026-04-26,April,Delivered,865.06,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00043,RS022,Home & Kitchen,Home & Kitchen Item 119,2,737.88,2026-04-29,April,Delivered,1475.76,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00044,RS004,Home & Kitchen,Home & Kitchen Item 209,1,478.81,2026-04-07,April,Returned,478.81,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00045,RS022,Kids Wear,Kids Wear Item 53,1,420.59,2026-04-29,April,Cancelled,420.59,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00046,RS003,Kids Wear,Kids Wear Item 653,1,788.08,2026-04-11,April,Returned,788.08,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00047,RS009,Ethnic Wear,Ethnic Wear Item 78,2,885.02,2026-04-18,April,Delivered,1770.04,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00048,RS023,Beauty & Personal Care,Beauty & Personal Care Item 441,3,503.63,2026-04-19,April,Delivered,1510.8899999999999,Pune Reseller 5,Pune,West,2026-01-25
+ORD00049,RS005,Ethnic Wear,Ethnic Wear Item 367,4,800.12,2026-04-28,April,Delivered,3200.48,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00050,RS007,Home & Kitchen,Home & Kitchen Item 417,1,1399.48,2026-04-18,April,Cancelled,1399.48,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00051,RS020,Home & Kitchen,Home & Kitchen Item 831,1,1865.37,2026-04-06,April,Pending,1865.37,Pune Reseller 2,Pune,West,2026-01-23
+ORD00052,RS006,Beauty & Personal Care,Beauty & Personal Care Item 422,2,165.11,2026-04-11,April,Returned,330.22,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00053,RS022,Beauty & Personal Care,Beauty & Personal Care Item 392,1,675.99,2026-04-26,April,Returned,675.99,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00054,RS002,Beauty & Personal Care,Beauty & Personal Care Item 841,3,293.58,2026-04-15,April,Delivered,880.74,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00055,RS008,Western Wear,Western Wear Item 991,1,976.03,2026-04-09,April,Cancelled,976.03,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00056,RS009,Western Wear,Western Wear Item 962,2,832.94,2026-04-27,April,Delivered,1665.88,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00057,RS001,Ethnic Wear,Ethnic Wear Item 611,1,1466.44,2026-04-09,April,Delivered,1466.44,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00058,RS014,Western Wear,Western Wear Item 922,1,1096.11,2026-04-17,April,Delivered,1096.11,Patna Reseller 2,Patna,East,2026-03-21
+ORD00059,RS019,Ethnic Wear,Ethnic Wear Item 552,1,447.83,2026-04-17,April,Cancelled,447.83,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00060,RS022,Home & Kitchen,Home & Kitchen Item 972,2,1534.51,2026-04-12,April,Delivered,3069.02,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00061,RS022,Beauty & Personal Care,Beauty & Personal Care Item 308,2,554.05,2026-04-04,April,Returned,1108.1,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00062,RS017,Western Wear,Western Wear Item 197,1,736.97,2026-04-10,April,Delivered,736.97,Patna Reseller 5,Patna,East,2026-02-19
+ORD00063,RS014,Home & Kitchen,Home & Kitchen Item 309,2,881.46,2026-04-06,April,Delivered,1762.92,Patna Reseller 2,Patna,East,2026-03-21
+ORD00064,RS013,Kids Wear,Kids Wear Item 622,1,249.26,2026-04-14,April,Returned,249.26,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00065,RS021,Western Wear,Western Wear Item 923,2,768.7,2026-04-17,April,Delivered,1537.4,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00066,RS006,Home & Kitchen,Home & Kitchen Item 839,2,709.82,2026-04-20,April,Delivered,1419.64,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00067,RS008,Home & Kitchen,Home & Kitchen Item 487,1,603.35,2026-04-01,April,Delivered,603.35,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00068,RS020,Beauty & Personal Care,Beauty & Personal Care Item 736,1,196.34,2026-04-21,April,Delivered,196.34,Pune Reseller 2,Pune,West,2026-01-23
+ORD00069,RS023,Western Wear,Western Wear Item 769,1,728.67,2026-04-23,April,Delivered,728.67,Pune Reseller 5,Pune,West,2026-01-25
+ORD00070,RS004,Home & Kitchen,Home & Kitchen Item 52,3,592.91,2026-04-23,April,Delivered,1778.73,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00071,RS018,Western Wear,Western Wear Item 544,1,1154.92,2026-04-26,April,Delivered,1154.92,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00072,RS018,Kids Wear,Kids Wear Item 914,3,866.53,2026-04-20,April,Returned,2599.59,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00073,RS017,Western Wear,Western Wear Item 487,1,1210.51,2026-04-06,April,Returned,1210.51,Patna Reseller 5,Patna,East,2026-02-19
+ORD00074,RS015,Western Wear,Western Wear Item 497,2,583.88,2026-04-25,April,Returned,1167.76,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00075,RS021,Western Wear,Western Wear Item 328,2,766.88,2026-04-08,April,Delivered,1533.76,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00076,RS018,Ethnic Wear,Ethnic Wear Item 66,1,564.91,2026-04-05,April,Returned,564.91,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00077,RS014,Western Wear,Western Wear Item 399,1,864.48,2026-04-07,April,Returned,864.48,Patna Reseller 2,Patna,East,2026-03-21
+ORD00078,RS019,Beauty & Personal Care,Beauty & Personal Care Item 7,3,161.7,2026-04-19,April,Delivered,485.09999999999997,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00079,RS012,Western Wear,Western Wear Item 766,3,719.49,2026-04-27,April,Delivered,2158.4700000000003,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00080,RS018,Home & Kitchen,Home & Kitchen Item 30,1,1815.06,2026-04-09,April,Delivered,1815.06,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00081,RS013,Western Wear,Western Wear Item 942,1,994.18,2026-04-06,April,Returned,994.18,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00082,RS005,Beauty & Personal Care,Beauty & Personal Care Item 28,3,496.18,2026-04-19,April,Delivered,1488.54,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00083,RS003,Home & Kitchen,Home & Kitchen Item 336,1,443.26,2026-04-02,April,Delivered,443.26,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00084,RS007,Kids Wear,Kids Wear Item 852,3,468.38,2026-04-09,April,Returned,1405.1399999999999,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00085,RS014,Western Wear,Western Wear Item 975,1,426.81,2026-04-18,April,Delivered,426.81,Patna Reseller 2,Patna,East,2026-03-21
+ORD00086,RS012,Western Wear,Western Wear Item 973,4,414.19,2026-04-02,April,Returned,1656.76,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00087,RS008,Ethnic Wear,Ethnic Wear Item 118,1,421.42,2026-04-05,April,Delivered,421.42,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00088,RS019,Beauty & Personal Care,Beauty & Personal Care Item 622,1,451.27,2026-04-12,April,Delivered,451.27,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00089,RS023,Ethnic Wear,Ethnic Wear Item 952,4,1300.23,2026-04-04,April,Delivered,5200.92,Pune Reseller 5,Pune,West,2026-01-25
+ORD00090,RS010,Kids Wear,Kids Wear Item 607,1,839.22,2026-04-23,April,Delivered,839.22,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00091,RS023,Home & Kitchen,Home & Kitchen Item 615,2,636.13,2026-04-10,April,Cancelled,1272.26,Pune Reseller 5,Pune,West,2026-01-25
+ORD00092,RS004,Home & Kitchen,Home & Kitchen Item 380,1,1217.68,2026-04-18,April,Delivered,1217.68,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00093,RS003,Kids Wear,Kids Wear Item 444,3,470.8,2026-04-27,April,Delivered,1412.4,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00094,RS012,Kids Wear,Kids Wear Item 535,2,787.66,2026-04-14,April,Delivered,1575.32,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00095,RS021,Western Wear,Western Wear Item 846,1,1116.79,2026-04-16,April,Delivered,1116.79,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00096,RS019,Western Wear,Western Wear Item 462,3,1158.13,2026-04-03,April,Delivered,3474.3900000000003,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00097,RS008,Home & Kitchen,Home & Kitchen Item 872,2,1224.73,2026-04-11,April,Delivered,2449.46,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00098,RS011,Ethnic Wear,Ethnic Wear Item 611,2,632.33,2026-04-11,April,Delivered,1264.66,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00099,RS023,Beauty & Personal Care,Beauty & Personal Care Item 738,1,510.26,2026-04-07,April,Delivered,510.26,Pune Reseller 5,Pune,West,2026-01-25
+ORD00100,RS014,Kids Wear,Kids Wear Item 459,2,741.81,2026-04-21,April,Returned,1483.62,Patna Reseller 2,Patna,East,2026-03-21
+ORD00101,RS001,Ethnic Wear,Ethnic Wear Item 378,2,642.76,2026-04-10,April,Delivered,1285.52,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00102,RS016,Kids Wear,Kids Wear Item 720,4,472.44,2026-04-18,April,Delivered,1889.76,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00103,RS015,Western Wear,Western Wear Item 761,1,587.83,2026-04-07,April,Delivered,587.83,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00104,RS018,Beauty & Personal Care,Beauty & Personal Care Item 742,1,597.61,2026-04-24,April,Delivered,597.61,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00105,RS019,Beauty & Personal Care,Beauty & Personal Care Item 304,1,490.01,2026-04-04,April,Returned,490.01,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00106,RS008,Western Wear,Western Wear Item 998,2,636.15,2026-04-05,April,Delivered,1272.3,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00107,RS002,Kids Wear,Kids Wear Item 106,1,702.32,2026-04-28,April,Returned,702.32,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00108,RS001,Kids Wear,Kids Wear Item 259,1,554.11,2026-04-06,April,Pending,554.11,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00109,RS016,Ethnic Wear,Ethnic Wear Item 55,1,470.88,2026-04-19,April,Delivered,470.88,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00110,RS005,Ethnic Wear,Ethnic Wear Item 783,1,1018.12,2026-04-08,April,Delivered,1018.12,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00111,RS014,Kids Wear,Kids Wear Item 931,1,762.98,2026-04-17,April,Delivered,762.98,Patna Reseller 2,Patna,East,2026-03-21
+ORD00112,RS015,Western Wear,Western Wear Item 625,1,908.1,2026-04-19,April,Delivered,908.1,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00113,RS004,Beauty & Personal Care,Beauty & Personal Care Item 246,1,284.06,2026-04-22,April,Delivered,284.06,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00114,RS006,Kids Wear,Kids Wear Item 299,1,350.75,2026-04-23,April,Delivered,350.75,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00115,RS002,Western Wear,Western Wear Item 240,2,1020.61,2026-04-15,April,Delivered,2041.22,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00116,RS009,Home & Kitchen,Home & Kitchen Item 118,2,1324.1,2026-04-30,April,Delivered,2648.2,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00117,RS018,Western Wear,Western Wear Item 170,1,490.54,2026-04-05,April,Delivered,490.54,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00118,RS010,Kids Wear,Kids Wear Item 706,3,784.76,2026-04-15,April,Delivered,2354.2799999999997,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00119,RS010,Home & Kitchen,Home & Kitchen Item 613,1,1895.82,2026-04-16,April,Delivered,1895.82,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00120,RS002,Beauty & Personal Care,Beauty & Personal Care Item 985,2,626.45,2026-04-01,April,Delivered,1252.9,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00121,RS022,Home & Kitchen,Home & Kitchen Item 276,4,1234.36,2026-04-25,April,Delivered,4937.44,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00122,RS019,Ethnic Wear,Ethnic Wear Item 285,1,1230.9,2026-04-21,April,Delivered,1230.9,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00123,RS006,Beauty & Personal Care,Beauty & Personal Care Item 419,3,432.33,2026-04-03,April,Delivered,1296.99,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00124,RS011,Western Wear,Western Wear Item 296,1,448.37,2026-04-14,April,Delivered,448.37,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00125,RS022,Beauty & Personal Care,Beauty & Personal Care Item 259,2,677.82,2026-04-15,April,Delivered,1355.64,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00126,RS011,Ethnic Wear,Ethnic Wear Item 674,3,1248.8,2026-04-27,April,Pending,3746.3999999999996,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00127,RS018,Kids Wear,Kids Wear Item 641,1,284.23,2026-04-20,April,Returned,284.23,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00128,RS015,Home & Kitchen,Home & Kitchen Item 902,1,565.4,2026-04-30,April,Delivered,565.4,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00129,RS023,Kids Wear,Kids Wear Item 163,2,267.77,2026-04-26,April,Delivered,535.54,Pune Reseller 5,Pune,West,2026-01-25
+ORD00130,RS010,Kids Wear,Kids Wear Item 473,1,607.96,2026-04-27,April,Cancelled,607.96,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00131,RS004,Home & Kitchen,Home & Kitchen Item 280,4,476.15,2026-04-10,April,Delivered,1904.6,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00132,RS014,Home & Kitchen,Home & Kitchen Item 196,1,1963.44,2026-04-18,April,Delivered,1963.44,Patna Reseller 2,Patna,East,2026-03-21
+ORD00133,RS020,Kids Wear,Kids Wear Item 875,3,820.56,2026-04-09,April,Returned,2461.68,Pune Reseller 2,Pune,West,2026-01-23
+ORD00134,RS014,Western Wear,Western Wear Item 306,1,1097.33,2026-04-01,April,Delivered,1097.33,Patna Reseller 2,Patna,East,2026-03-21
+ORD00135,RS019,Kids Wear,Kids Wear Item 354,3,677.96,2026-04-15,April,Delivered,2033.88,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00136,RS011,Kids Wear,Kids Wear Item 715,1,602.23,2026-04-11,April,Cancelled,602.23,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00137,RS008,Kids Wear,Kids Wear Item 485,2,400.82,2026-04-02,April,Delivered,801.64,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00138,RS023,Beauty & Personal Care,Beauty & Personal Care Item 156,4,396.8,2026-04-26,April,Returned,1587.2,Pune Reseller 5,Pune,West,2026-01-25
+ORD00139,RS016,Beauty & Personal Care,Beauty & Personal Care Item 896,4,231.06,2026-04-11,April,Cancelled,924.24,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00140,RS015,Ethnic Wear,Ethnic Wear Item 671,1,1400.49,2026-04-05,April,Delivered,1400.49,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00141,RS005,Ethnic Wear,Ethnic Wear Item 666,1,1258.68,2026-04-20,April,Delivered,1258.68,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00142,RS003,Beauty & Personal Care,Beauty & Personal Care Item 642,3,703.02,2026-04-13,April,Pending,2109.06,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00143,RS023,Beauty & Personal Care,Beauty & Personal Care Item 647,1,466.17,2026-04-20,April,Delivered,466.17,Pune Reseller 5,Pune,West,2026-01-25
+ORD00144,RS022,Beauty & Personal Care,Beauty & Personal Care Item 779,2,797.33,2026-04-14,April,Pending,1594.66,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00145,RS021,Home & Kitchen,Home & Kitchen Item 48,1,379.91,2026-04-10,April,Cancelled,379.91,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00146,RS011,Home & Kitchen,Home & Kitchen Item 422,1,727.06,2026-04-05,April,Delivered,727.06,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00147,RS019,Home & Kitchen,Home & Kitchen Item 635,1,523.1,2026-04-20,April,Cancelled,523.1,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00148,RS022,Western Wear,Western Wear Item 471,1,1216.19,2026-04-15,April,Delivered,1216.19,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00149,RS009,Home & Kitchen,Home & Kitchen Item 162,1,1817.04,2026-04-10,April,Delivered,1817.04,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00150,RS003,Kids Wear,Kids Wear Item 707,2,473.62,2026-04-21,April,Pending,947.24,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00151,RS009,Kids Wear,Kids Wear Item 243,4,445.38,2026-04-28,April,Delivered,1781.52,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00152,RS013,Kids Wear,Kids Wear Item 850,4,622.63,2026-04-10,April,Delivered,2490.52,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00153,RS022,Western Wear,Western Wear Item 51,3,356.69,2026-04-25,April,Returned,1070.07,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00154,RS020,Home & Kitchen,Home & Kitchen Item 622,3,1698.11,2026-04-25,April,Returned,5094.33,Pune Reseller 2,Pune,West,2026-01-23
+ORD00155,RS012,Western Wear,Western Wear Item 676,1,529.63,2026-04-25,April,Returned,529.63,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00156,RS022,Home & Kitchen,Home & Kitchen Item 808,3,1329.85,2026-04-21,April,Delivered,3989.5499999999997,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00157,RS015,Ethnic Wear,Ethnic Wear Item 766,1,800.35,2026-04-30,April,Delivered,800.35,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00158,RS014,Ethnic Wear,Ethnic Wear Item 936,1,544.38,2026-04-12,April,Delivered,544.38,Patna Reseller 2,Patna,East,2026-03-21
+ORD00159,RS009,Home & Kitchen,Home & Kitchen Item 303,3,661.55,2026-04-16,April,Pending,1984.6499999999999,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00160,RS011,Home & Kitchen,Home & Kitchen Item 881,1,1042.0,2026-04-25,April,Pending,1042.0,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00161,RS022,Home & Kitchen,Home & Kitchen Item 93,4,1962.9,2026-04-26,April,Delivered,7851.6,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00162,RS013,Ethnic Wear,Ethnic Wear Item 269,1,989.23,2026-04-22,April,Returned,989.23,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00163,RS019,Western Wear,Western Wear Item 26,1,955.62,2026-04-22,April,Delivered,955.62,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00164,RS020,Beauty & Personal Care,Beauty & Personal Care Item 651,3,513.91,2026-04-08,April,Delivered,1541.73,Pune Reseller 2,Pune,West,2026-01-23
+ORD00165,RS015,Beauty & Personal Care,Beauty & Personal Care Item 39,1,345.42,2026-04-05,April,Delivered,345.42,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00166,RS010,Beauty & Personal Care,Beauty & Personal Care Item 465,1,224.48,2026-04-18,April,Delivered,224.48,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00167,RS012,Home & Kitchen,Home & Kitchen Item 745,4,1536.65,2026-04-14,April,Delivered,6146.6,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00168,RS005,Beauty & Personal Care,Beauty & Personal Care Item 975,3,574.7,2026-04-20,April,Delivered,1724.1000000000001,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00169,RS009,Ethnic Wear,Ethnic Wear Item 102,1,806.58,2026-04-08,April,Cancelled,806.58,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00170,RS022,Western Wear,Western Wear Item 195,2,1205.61,2026-04-02,April,Delivered,2411.22,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00171,RS004,Beauty & Personal Care,Beauty & Personal Care Item 612,1,684.72,2026-04-07,April,Delivered,684.72,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00172,RS001,Ethnic Wear,Ethnic Wear Item 71,4,765.86,2026-04-26,April,Delivered,3063.44,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00173,RS018,Western Wear,Western Wear Item 808,3,554.15,2026-04-11,April,Returned,1662.4499999999998,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00174,RS020,Ethnic Wear,Ethnic Wear Item 818,1,1343.25,2026-04-05,April,Delivered,1343.25,Pune Reseller 2,Pune,West,2026-01-23
+ORD00175,RS006,Ethnic Wear,Ethnic Wear Item 244,1,1352.09,2026-04-12,April,Returned,1352.09,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00176,RS019,Western Wear,Western Wear Item 117,1,514.53,2026-04-24,April,Delivered,514.53,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00177,RS003,Kids Wear,Kids Wear Item 227,1,754.71,2026-04-04,April,Delivered,754.71,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00178,RS020,Ethnic Wear,Ethnic Wear Item 659,3,1260.55,2026-04-17,April,Delivered,3781.6499999999996,Pune Reseller 2,Pune,West,2026-01-23
+ORD00179,RS001,Ethnic Wear,Ethnic Wear Item 730,1,925.88,2026-04-22,April,Delivered,925.88,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00180,RS015,Ethnic Wear,Ethnic Wear Item 640,2,487.87,2026-04-03,April,Delivered,975.74,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00181,RS021,Kids Wear,Kids Wear Item 465,1,711.9,2026-04-20,April,Delivered,711.9,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00182,RS017,Kids Wear,Kids Wear Item 899,2,313.47,2026-04-28,April,Delivered,626.94,Patna Reseller 5,Patna,East,2026-02-19
+ORD00183,RS018,Home & Kitchen,Home & Kitchen Item 848,1,586.04,2026-04-08,April,Delivered,586.04,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00184,RS015,Western Wear,Western Wear Item 384,1,1042.13,2026-04-11,April,Delivered,1042.13,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00185,RS005,Home & Kitchen,Home & Kitchen Item 99,1,1052.68,2026-04-03,April,Delivered,1052.68,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00186,RS012,Home & Kitchen,Home & Kitchen Item 687,2,1200.47,2026-04-18,April,Delivered,2400.94,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00187,RS004,Western Wear,Western Wear Item 739,4,1178.93,2026-04-14,April,Cancelled,4715.72,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00188,RS002,Beauty & Personal Care,Beauty & Personal Care Item 159,1,539.27,2026-04-19,April,Delivered,539.27,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00189,RS022,Kids Wear,Kids Wear Item 781,1,799.73,2026-04-18,April,Delivered,799.73,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00190,RS009,Kids Wear,Kids Wear Item 629,3,773.69,2026-04-25,April,Returned,2321.07,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00191,RS022,Home & Kitchen,Home & Kitchen Item 30,3,246.26,2026-04-27,April,Delivered,738.78,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00192,RS006,Western Wear,Western Wear Item 891,3,1073.29,2026-04-12,April,Delivered,3219.87,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00193,RS005,Kids Wear,Kids Wear Item 94,1,509.51,2026-04-21,April,Pending,509.51,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00194,RS017,Western Wear,Western Wear Item 333,1,747.84,2026-04-12,April,Delivered,747.84,Patna Reseller 5,Patna,East,2026-02-19
+ORD00195,RS019,Kids Wear,Kids Wear Item 691,1,823.17,2026-04-25,April,Delivered,823.17,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00196,RS003,Western Wear,Western Wear Item 221,1,977.84,2026-04-15,April,Delivered,977.84,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00197,RS017,Ethnic Wear,Ethnic Wear Item 540,1,871.9,2026-04-22,April,Delivered,871.9,Patna Reseller 5,Patna,East,2026-02-19
+ORD00198,RS022,Western Wear,Western Wear Item 309,4,558.49,2026-04-02,April,Delivered,2233.96,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00199,RS007,Home & Kitchen,Home & Kitchen Item 765,1,1574.49,2026-04-04,April,Delivered,1574.49,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00200,RS014,Ethnic Wear,Ethnic Wear Item 685,2,817.23,2026-04-17,April,Delivered,1634.46,Patna Reseller 2,Patna,East,2026-03-21
+ORD00201,RS012,Ethnic Wear,Ethnic Wear Item 80,1,1346.94,2026-04-01,April,Delivered,1346.94,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00202,RS011,Kids Wear,Kids Wear Item 415,2,621.71,2026-04-14,April,Delivered,1243.42,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00203,RS001,Beauty & Personal Care,Beauty & Personal Care Item 942,4,260.72,2026-04-15,April,Returned,1042.88,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00204,RS012,Ethnic Wear,Ethnic Wear Item 81,1,1327.93,2026-04-19,April,Delivered,1327.93,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00205,RS013,Beauty & Personal Care,Beauty & Personal Care Item 523,1,633.77,2026-04-25,April,Delivered,633.77,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00206,RS021,Ethnic Wear,Ethnic Wear Item 982,3,959.95,2026-04-12,April,Delivered,2879.8500000000004,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00207,RS021,Home & Kitchen,Home & Kitchen Item 157,1,624.28,2026-04-07,April,Delivered,624.28,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00208,RS021,Ethnic Wear,Ethnic Wear Item 779,2,1445.42,2026-04-15,April,Returned,2890.84,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00209,RS019,Kids Wear,Kids Wear Item 331,2,849.7,2026-04-21,April,Pending,1699.4,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00210,RS021,Western Wear,Western Wear Item 282,1,766.77,2026-04-21,April,Delivered,766.77,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00211,RS019,Ethnic Wear,Ethnic Wear Item 378,1,957.07,2026-04-15,April,Delivered,957.07,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00212,RS010,Ethnic Wear,Ethnic Wear Item 394,3,1349.68,2026-04-20,April,Delivered,4049.04,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00213,RS015,Kids Wear,Kids Wear Item 830,2,869.25,2026-04-02,April,Delivered,1738.5,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00214,RS019,Home & Kitchen,Home & Kitchen Item 462,1,777.75,2026-04-05,April,Pending,777.75,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00215,RS004,Home & Kitchen,Home & Kitchen Item 177,4,1706.28,2026-04-03,April,Delivered,6825.12,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00216,RS002,Western Wear,Western Wear Item 373,1,764.87,2026-04-17,April,Delivered,764.87,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00217,RS012,Beauty & Personal Care,Beauty & Personal Care Item 809,2,400.82,2026-04-22,April,Delivered,801.64,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00218,RS021,Home & Kitchen,Home & Kitchen Item 259,1,317.64,2026-04-22,April,Delivered,317.64,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00219,RS022,Beauty & Personal Care,Beauty & Personal Care Item 145,1,540.76,2026-04-03,April,Delivered,540.76,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00220,RS012,Western Wear,Western Wear Item 961,2,972.25,2026-04-05,April,Delivered,1944.5,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00221,RS003,Western Wear,Western Wear Item 720,2,706.85,2026-04-27,April,Delivered,1413.7,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00222,RS022,Beauty & Personal Care,Beauty & Personal Care Item 372,2,209.74,2026-04-17,April,Delivered,419.48,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00223,RS010,Ethnic Wear,Ethnic Wear Item 141,4,634.61,2026-04-16,April,Delivered,2538.44,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00224,RS005,Ethnic Wear,Ethnic Wear Item 757,1,1327.87,2026-04-25,April,Delivered,1327.87,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00225,RS017,Ethnic Wear,Ethnic Wear Item 158,2,769.44,2026-04-05,April,Delivered,1538.88,Patna Reseller 5,Patna,East,2026-02-19
+ORD00226,RS006,Ethnic Wear,Ethnic Wear Item 449,2,1161.13,2026-04-29,April,Delivered,2322.26,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00227,RS002,Western Wear,Western Wear Item 771,1,991.54,2026-04-15,April,Delivered,991.54,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00228,RS015,Western Wear,Western Wear Item 856,4,576.21,2026-04-26,April,Delivered,2304.84,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00229,RS007,Western Wear,Western Wear Item 797,4,1248.77,2026-04-15,April,Returned,4995.08,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00230,RS013,Kids Wear,Kids Wear Item 142,1,521.13,2026-04-07,April,Returned,521.13,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00231,RS009,Ethnic Wear,Ethnic Wear Item 867,1,927.65,2026-04-30,April,Delivered,927.65,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00232,RS017,Beauty & Personal Care,Beauty & Personal Care Item 526,2,334.29,2026-04-09,April,Delivered,668.58,Patna Reseller 5,Patna,East,2026-02-19
+ORD00233,RS005,Home & Kitchen,Home & Kitchen Item 358,3,364.08,2026-04-27,April,Delivered,1092.24,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00234,RS001,Western Wear,Western Wear Item 384,1,725.63,2026-04-13,April,Pending,725.63,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00235,RS008,Ethnic Wear,Ethnic Wear Item 150,3,1422.91,2026-04-21,April,Delivered,4268.7300000000005,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00236,RS005,Ethnic Wear,Ethnic Wear Item 723,1,1408.14,2026-04-27,April,Delivered,1408.14,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00237,RS016,Kids Wear,Kids Wear Item 154,1,252.41,2026-04-09,April,Delivered,252.41,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00238,RS018,Beauty & Personal Care,Beauty & Personal Care Item 309,1,544.77,2026-04-25,April,Delivered,544.77,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00239,RS004,Ethnic Wear,Ethnic Wear Item 857,2,860.81,2026-04-15,April,Delivered,1721.62,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00240,RS016,Kids Wear,Kids Wear Item 299,1,259.68,2026-04-08,April,Returned,259.68,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00241,RS014,Ethnic Wear,Ethnic Wear Item 88,2,787.1,2026-04-06,April,Delivered,1574.2,Patna Reseller 2,Patna,East,2026-03-21
+ORD00242,RS017,Beauty & Personal Care,Beauty & Personal Care Item 520,1,192.99,2026-04-17,April,Returned,192.99,Patna Reseller 5,Patna,East,2026-02-19
+ORD00243,RS018,Ethnic Wear,Ethnic Wear Item 260,1,1359.66,2026-04-13,April,Pending,1359.66,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00244,RS001,Western Wear,Western Wear Item 791,1,413.18,2026-04-22,April,Delivered,413.18,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00245,RS019,Home & Kitchen,Home & Kitchen Item 659,1,797.53,2026-04-18,April,Delivered,797.53,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00246,RS006,Home & Kitchen,Home & Kitchen Item 831,4,1431.43,2026-04-16,April,Delivered,5725.72,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00247,RS005,Ethnic Wear,Ethnic Wear Item 811,1,1252.81,2026-04-10,April,Delivered,1252.81,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00248,RS007,Beauty & Personal Care,Beauty & Personal Care Item 557,1,354.14,2026-04-13,April,Pending,354.14,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00249,RS016,Western Wear,Western Wear Item 49,1,1064.63,2026-04-12,April,Cancelled,1064.63,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00250,RS021,Western Wear,Western Wear Item 451,1,467.25,2026-04-29,April,Delivered,467.25,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00251,RS013,Western Wear,Western Wear Item 532,2,526.48,2026-04-12,April,Cancelled,1052.96,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00252,RS009,Home & Kitchen,Home & Kitchen Item 185,1,1507.75,2026-04-20,April,Pending,1507.75,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00253,RS018,Western Wear,Western Wear Item 618,1,446.47,2026-04-10,April,Delivered,446.47,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00254,RS023,Western Wear,Western Wear Item 934,1,1004.28,2026-04-02,April,Returned,1004.28,Pune Reseller 5,Pune,West,2026-01-25
+ORD00255,RS012,Kids Wear,Kids Wear Item 77,2,531.71,2026-04-26,April,Cancelled,1063.42,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00256,RS022,Kids Wear,Kids Wear Item 32,3,485.15,2026-04-22,April,Delivered,1455.4499999999998,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00257,RS005,Beauty & Personal Care,Beauty & Personal Care Item 798,1,589.76,2026-04-05,April,Delivered,589.76,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00258,RS021,Western Wear,Western Wear Item 461,2,712.71,2026-04-20,April,Delivered,1425.42,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00259,RS012,Western Wear,Western Wear Item 322,2,1073.93,2026-04-17,April,Delivered,2147.86,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00260,RS021,Western Wear,Western Wear Item 397,1,1261.49,2026-04-06,April,Delivered,1261.49,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00261,RS018,Ethnic Wear,Ethnic Wear Item 293,2,1251.46,2026-04-07,April,Pending,2502.92,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00262,RS023,Beauty & Personal Care,Beauty & Personal Care Item 177,1,468.28,2026-04-28,April,Delivered,468.28,Pune Reseller 5,Pune,West,2026-01-25
+ORD00263,RS023,Kids Wear,Kids Wear Item 684,2,306.06,2026-04-28,April,Pending,612.12,Pune Reseller 5,Pune,West,2026-01-25
+ORD00264,RS012,Home & Kitchen,Home & Kitchen Item 729,1,1188.99,2026-04-10,April,Cancelled,1188.99,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00265,RS023,Beauty & Personal Care,Beauty & Personal Care Item 206,2,563.51,2026-04-17,April,Delivered,1127.02,Pune Reseller 5,Pune,West,2026-01-25
+ORD00266,RS005,Western Wear,Western Wear Item 823,1,818.32,2026-04-19,April,Delivered,818.32,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00267,RS018,Ethnic Wear,Ethnic Wear Item 737,1,1371.67,2026-04-13,April,Pending,1371.67,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00268,RS016,Kids Wear,Kids Wear Item 325,3,748.96,2026-04-03,April,Delivered,2246.88,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00269,RS021,Ethnic Wear,Ethnic Wear Item 799,1,911.42,2026-04-05,April,Cancelled,911.42,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00270,RS018,Kids Wear,Kids Wear Item 890,4,367.28,2026-04-14,April,Delivered,1469.12,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00271,RS002,Home & Kitchen,Home & Kitchen Item 727,1,1131.58,2026-04-06,April,Delivered,1131.58,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00272,RS008,Western Wear,Western Wear Item 202,3,1242.86,2026-04-28,April,Delivered,3728.58,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00273,RS021,Beauty & Personal Care,Beauty & Personal Care Item 515,2,327.39,2026-04-20,April,Delivered,654.78,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00274,RS021,Ethnic Wear,Ethnic Wear Item 924,1,1434.77,2026-04-22,April,Delivered,1434.77,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00275,RS020,Western Wear,Western Wear Item 47,1,1226.73,2026-04-28,April,Delivered,1226.73,Pune Reseller 2,Pune,West,2026-01-23
+ORD00276,RS021,Home & Kitchen,Home & Kitchen Item 655,1,675.38,2026-04-19,April,Delivered,675.38,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00277,RS001,Kids Wear,Kids Wear Item 825,1,656.66,2026-04-10,April,Delivered,656.66,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00278,RS022,Western Wear,Western Wear Item 496,2,779.87,2026-04-06,April,Delivered,1559.74,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00279,RS015,Western Wear,Western Wear Item 882,1,925.33,2026-04-23,April,Delivered,925.33,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00280,RS012,Beauty & Personal Care,Beauty & Personal Care Item 248,1,234.0,2026-04-18,April,Delivered,234.0,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00281,RS015,Ethnic Wear,Ethnic Wear Item 394,1,893.56,2026-04-02,April,Delivered,893.56,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00282,RS020,Western Wear,Western Wear Item 592,3,1263.55,2026-04-27,April,Delivered,3790.6499999999996,Pune Reseller 2,Pune,West,2026-01-23
+ORD00283,RS011,Ethnic Wear,Ethnic Wear Item 316,4,574.28,2026-04-15,April,Delivered,2297.12,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00284,RS016,Ethnic Wear,Ethnic Wear Item 362,1,1438.76,2026-04-08,April,Delivered,1438.76,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00285,RS002,Ethnic Wear,Ethnic Wear Item 293,3,943.38,2026-04-21,April,Delivered,2830.14,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00286,RS018,Ethnic Wear,Ethnic Wear Item 783,1,517.25,2026-04-09,April,Returned,517.25,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00287,RS013,Western Wear,Western Wear Item 296,2,729.55,2026-04-07,April,Delivered,1459.1,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00288,RS003,Western Wear,Western Wear Item 697,1,776.84,2026-04-27,April,Pending,776.84,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00289,RS020,Ethnic Wear,Ethnic Wear Item 572,1,1471.59,2026-04-26,April,Pending,1471.59,Pune Reseller 2,Pune,West,2026-01-23
+ORD00290,RS012,Home & Kitchen,Home & Kitchen Item 40,1,557.3,2026-04-17,April,Delivered,557.3,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00291,RS005,Home & Kitchen,Home & Kitchen Item 528,1,1646.14,2026-04-05,April,Delivered,1646.14,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00292,RS005,Western Wear,Western Wear Item 307,1,931.41,2026-04-20,April,Returned,931.41,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00293,RS019,Western Wear,Western Wear Item 487,1,1135.87,2026-04-23,April,Delivered,1135.87,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00294,RS001,Western Wear,Western Wear Item 921,4,989.12,2026-04-19,April,Delivered,3956.48,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00295,RS023,Kids Wear,Kids Wear Item 795,1,636.99,2026-04-21,April,Returned,636.99,Pune Reseller 5,Pune,West,2026-01-25
+ORD00296,RS019,Kids Wear,Kids Wear Item 739,2,717.91,2026-04-06,April,Delivered,1435.82,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00297,RS020,Home & Kitchen,Home & Kitchen Item 971,3,883.34,2026-04-08,April,Delivered,2650.02,Pune Reseller 2,Pune,West,2026-01-23
+ORD00298,RS023,Ethnic Wear,Ethnic Wear Item 209,1,419.83,2026-04-05,April,Delivered,419.83,Pune Reseller 5,Pune,West,2026-01-25
+ORD00299,RS014,Kids Wear,Kids Wear Item 64,1,646.46,2026-04-28,April,Returned,646.46,Patna Reseller 2,Patna,East,2026-03-21
+ORD00300,RS023,Ethnic Wear,Ethnic Wear Item 386,1,627.08,2026-04-22,April,Delivered,627.08,Pune Reseller 5,Pune,West,2026-01-25
+ORD00301,RS011,Beauty & Personal Care,Beauty & Personal Care Item 791,1,447.78,2026-05-18,May,Delivered,447.78,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00302,RS022,Kids Wear,Kids Wear Item 286,2,699.65,2026-05-07,May,Pending,1399.3,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00303,RS018,Ethnic Wear,Ethnic Wear Item 213,4,1434.63,2026-05-25,May,Delivered,5738.52,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00304,RS023,Home & Kitchen,Home & Kitchen Item 739,1,769.67,2026-05-30,May,Cancelled,769.67,Pune Reseller 5,Pune,West,2026-01-25
+ORD00305,RS009,Ethnic Wear,Ethnic Wear Item 839,1,1029.82,2026-05-29,May,Pending,1029.82,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00306,RS012,Beauty & Personal Care,Beauty & Personal Care Item 81,1,672.0,2026-05-10,May,Pending,672.0,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00307,RS012,Beauty & Personal Care,Beauty & Personal Care Item 552,2,575.38,2026-05-07,May,Delivered,1150.76,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00308,RS009,Beauty & Personal Care,Beauty & Personal Care Item 246,1,601.51,2026-05-20,May,Returned,601.51,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00309,RS008,Ethnic Wear,Ethnic Wear Item 424,1,1394.7,2026-05-08,May,Delivered,1394.7,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00310,RS011,Home & Kitchen,Home & Kitchen Item 952,2,379.98,2026-05-01,May,Pending,759.96,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00311,RS006,Western Wear,Western Wear Item 775,3,1237.28,2026-05-16,May,Delivered,3711.84,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00312,RS010,Ethnic Wear,Ethnic Wear Item 238,3,1109.49,2026-05-03,May,Delivered,3328.4700000000003,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00313,RS018,Home & Kitchen,Home & Kitchen Item 904,1,1729.6,2026-05-30,May,Delivered,1729.6,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00314,RS006,Beauty & Personal Care,Beauty & Personal Care Item 960,3,172.62,2026-05-26,May,Delivered,517.86,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00315,RS010,Beauty & Personal Care,Beauty & Personal Care Item 344,2,155.02,2026-05-04,May,Cancelled,310.04,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00316,RS010,Western Wear,Western Wear Item 872,1,958.25,2026-05-29,May,Cancelled,958.25,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00317,RS017,Western Wear,Western Wear Item 664,1,532.17,2026-05-06,May,Returned,532.17,Patna Reseller 5,Patna,East,2026-02-19
+ORD00318,RS009,Home & Kitchen,Home & Kitchen Item 776,1,224.35,2026-05-10,May,Delivered,224.35,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00319,RS007,Ethnic Wear,Ethnic Wear Item 336,3,1340.76,2026-05-27,May,Delivered,4022.2799999999997,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00320,RS003,Western Wear,Western Wear Item 255,4,439.62,2026-05-16,May,Delivered,1758.48,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00321,RS001,Ethnic Wear,Ethnic Wear Item 597,2,658.07,2026-05-31,May,Delivered,1316.14,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00322,RS019,Ethnic Wear,Ethnic Wear Item 477,2,1118.05,2026-05-02,May,Delivered,2236.1,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00323,RS010,Ethnic Wear,Ethnic Wear Item 319,3,1153.68,2026-05-29,May,Returned,3461.04,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00324,RS023,Ethnic Wear,Ethnic Wear Item 981,1,1406.74,2026-05-20,May,Delivered,1406.74,Pune Reseller 5,Pune,West,2026-01-25
+ORD00325,RS005,Western Wear,Western Wear Item 563,4,781.23,2026-05-12,May,Delivered,3124.92,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00326,RS016,Home & Kitchen,Home & Kitchen Item 773,3,1642.59,2026-05-25,May,Delivered,4927.7699999999995,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00327,RS020,Beauty & Personal Care,Beauty & Personal Care Item 940,1,202.22,2026-05-23,May,Delivered,202.22,Pune Reseller 2,Pune,West,2026-01-23
+ORD00328,RS019,Ethnic Wear,Ethnic Wear Item 154,3,1310.65,2026-05-07,May,Delivered,3931.9500000000003,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00329,RS006,Ethnic Wear,Ethnic Wear Item 501,1,971.38,2026-05-07,May,Returned,971.38,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00330,RS003,Beauty & Personal Care,Beauty & Personal Care Item 468,1,438.56,2026-05-05,May,Delivered,438.56,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00331,RS019,Ethnic Wear,Ethnic Wear Item 261,3,907.62,2026-05-24,May,Delivered,2722.86,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00332,RS001,Home & Kitchen,Home & Kitchen Item 555,1,1239.96,2026-05-12,May,Returned,1239.96,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00333,RS002,Beauty & Personal Care,Beauty & Personal Care Item 185,4,193.86,2026-05-02,May,Delivered,775.44,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00334,RS005,Home & Kitchen,Home & Kitchen Item 913,2,1960.0,2026-05-14,May,Delivered,3920.0,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00335,RS013,Western Wear,Western Wear Item 678,1,1220.26,2026-05-03,May,Delivered,1220.26,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00336,RS018,Ethnic Wear,Ethnic Wear Item 131,1,1345.32,2026-05-18,May,Delivered,1345.32,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00337,RS008,Home & Kitchen,Home & Kitchen Item 558,4,1560.12,2026-05-15,May,Delivered,6240.48,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00338,RS014,Western Wear,Western Wear Item 194,1,1131.19,2026-05-12,May,Delivered,1131.19,Patna Reseller 2,Patna,East,2026-03-21
+ORD00339,RS004,Ethnic Wear,Ethnic Wear Item 17,2,1125.22,2026-05-30,May,Cancelled,2250.44,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00340,RS008,Ethnic Wear,Ethnic Wear Item 894,1,509.99,2026-05-20,May,Delivered,509.99,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00341,RS002,Ethnic Wear,Ethnic Wear Item 885,1,447.66,2026-05-18,May,Delivered,447.66,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00342,RS002,Ethnic Wear,Ethnic Wear Item 327,1,1491.83,2026-05-30,May,Returned,1491.83,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00343,RS019,Kids Wear,Kids Wear Item 677,1,686.15,2026-05-10,May,Cancelled,686.15,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00344,RS017,Ethnic Wear,Ethnic Wear Item 753,1,729.55,2026-05-31,May,Delivered,729.55,Patna Reseller 5,Patna,East,2026-02-19
+ORD00345,RS006,Kids Wear,Kids Wear Item 688,1,526.68,2026-05-12,May,Cancelled,526.68,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00346,RS013,Home & Kitchen,Home & Kitchen Item 189,1,772.72,2026-05-05,May,Delivered,772.72,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00347,RS018,Western Wear,Western Wear Item 475,1,1155.87,2026-05-23,May,Delivered,1155.87,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00348,RS002,Kids Wear,Kids Wear Item 262,2,878.06,2026-05-05,May,Delivered,1756.12,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00349,RS007,Ethnic Wear,Ethnic Wear Item 742,1,485.98,2026-05-12,May,Delivered,485.98,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00350,RS007,Ethnic Wear,Ethnic Wear Item 193,2,813.88,2026-05-02,May,Cancelled,1627.76,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00351,RS019,Home & Kitchen,Home & Kitchen Item 311,1,1204.93,2026-05-28,May,Cancelled,1204.93,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00352,RS001,Ethnic Wear,Ethnic Wear Item 491,2,608.03,2026-05-24,May,Pending,1216.06,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00353,RS008,Kids Wear,Kids Wear Item 795,1,706.45,2026-05-08,May,Delivered,706.45,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00354,RS010,Western Wear,Western Wear Item 904,1,855.97,2026-05-09,May,Delivered,855.97,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00355,RS016,Western Wear,Western Wear Item 937,2,1111.68,2026-05-25,May,Returned,2223.36,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00356,RS007,Western Wear,Western Wear Item 17,2,742.23,2026-05-08,May,Returned,1484.46,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00357,RS009,Kids Wear,Kids Wear Item 338,2,628.62,2026-05-10,May,Delivered,1257.24,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00358,RS008,Western Wear,Western Wear Item 346,1,1140.69,2026-05-21,May,Cancelled,1140.69,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00359,RS009,Home & Kitchen,Home & Kitchen Item 173,2,1078.52,2026-05-24,May,Delivered,2157.04,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00360,RS012,Ethnic Wear,Ethnic Wear Item 658,1,1191.34,2026-05-30,May,Cancelled,1191.34,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00361,RS002,Western Wear,Western Wear Item 783,1,1146.12,2026-05-27,May,Delivered,1146.12,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00362,RS001,Western Wear,Western Wear Item 224,1,1149.42,2026-05-23,May,Delivered,1149.42,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00363,RS017,Western Wear,Western Wear Item 495,2,406.43,2026-05-30,May,Delivered,812.86,Patna Reseller 5,Patna,East,2026-02-19
+ORD00364,RS022,Western Wear,Western Wear Item 740,2,355.28,2026-05-01,May,Delivered,710.56,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00365,RS009,Western Wear,Western Wear Item 826,1,621.35,2026-05-23,May,Delivered,621.35,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00366,RS006,Ethnic Wear,Ethnic Wear Item 259,1,504.95,2026-05-07,May,Delivered,504.95,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00367,RS012,Ethnic Wear,Ethnic Wear Item 250,1,835.59,2026-05-13,May,Delivered,835.59,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00368,RS023,Ethnic Wear,Ethnic Wear Item 666,3,1151.45,2026-05-21,May,Pending,3454.3500000000004,Pune Reseller 5,Pune,West,2026-01-25
+ORD00369,RS002,Ethnic Wear,Ethnic Wear Item 720,2,816.19,2026-05-02,May,Delivered,1632.38,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00370,RS006,Ethnic Wear,Ethnic Wear Item 879,2,1328.86,2026-05-11,May,Delivered,2657.72,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00371,RS004,Beauty & Personal Care,Beauty & Personal Care Item 909,1,746.45,2026-05-29,May,Cancelled,746.45,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00372,RS019,Western Wear,Western Wear Item 557,1,393.23,2026-05-30,May,Delivered,393.23,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00373,RS019,Kids Wear,Kids Wear Item 602,3,365.58,2026-05-01,May,Pending,1096.74,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00374,RS005,Home & Kitchen,Home & Kitchen Item 578,1,1481.88,2026-05-03,May,Delivered,1481.88,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00375,RS008,Kids Wear,Kids Wear Item 774,2,801.14,2026-05-18,May,Delivered,1602.28,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00376,RS005,Home & Kitchen,Home & Kitchen Item 55,1,1439.76,2026-05-24,May,Pending,1439.76,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00377,RS004,Western Wear,Western Wear Item 610,1,1145.74,2026-05-25,May,Delivered,1145.74,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00378,RS013,Beauty & Personal Care,Beauty & Personal Care Item 503,2,361.14,2026-05-26,May,Pending,722.28,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00379,RS008,Western Wear,Western Wear Item 390,1,1243.09,2026-05-22,May,Delivered,1243.09,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00380,RS003,Home & Kitchen,Home & Kitchen Item 158,1,730.68,2026-05-03,May,Delivered,730.68,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00381,RS013,Home & Kitchen,Home & Kitchen Item 94,2,1340.02,2026-05-11,May,Delivered,2680.04,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00382,RS001,Beauty & Personal Care,Beauty & Personal Care Item 192,2,438.08,2026-05-04,May,Delivered,876.16,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00383,RS014,Western Wear,Western Wear Item 568,1,876.0,2026-05-01,May,Delivered,876.0,Patna Reseller 2,Patna,East,2026-03-21
+ORD00384,RS003,Kids Wear,Kids Wear Item 398,3,758.89,2026-05-01,May,Delivered,2276.67,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00385,RS003,Home & Kitchen,Home & Kitchen Item 174,4,1206.17,2026-05-08,May,Delivered,4824.68,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00386,RS022,Western Wear,Western Wear Item 172,1,480.9,2026-05-16,May,Delivered,480.9,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00387,RS014,Ethnic Wear,Ethnic Wear Item 253,2,728.73,2026-05-12,May,Delivered,1457.46,Patna Reseller 2,Patna,East,2026-03-21
+ORD00388,RS021,Western Wear,Western Wear Item 972,1,934.84,2026-05-05,May,Delivered,934.84,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00389,RS013,Ethnic Wear,Ethnic Wear Item 441,3,1081.21,2026-05-11,May,Delivered,3243.63,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00390,RS021,Beauty & Personal Care,Beauty & Personal Care Item 491,1,237.48,2026-05-31,May,Delivered,237.48,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00391,RS011,Ethnic Wear,Ethnic Wear Item 503,1,837.06,2026-05-24,May,Delivered,837.06,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00392,RS019,Home & Kitchen,Home & Kitchen Item 117,1,785.6,2026-05-26,May,Delivered,785.6,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00393,RS019,Ethnic Wear,Ethnic Wear Item 976,1,1495.99,2026-05-25,May,Delivered,1495.99,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00394,RS015,Beauty & Personal Care,Beauty & Personal Care Item 839,2,285.27,2026-05-27,May,Delivered,570.54,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00395,RS014,Kids Wear,Kids Wear Item 733,1,339.47,2026-05-09,May,Delivered,339.47,Patna Reseller 2,Patna,East,2026-03-21
+ORD00396,RS014,Home & Kitchen,Home & Kitchen Item 548,4,332.14,2026-05-16,May,Delivered,1328.56,Patna Reseller 2,Patna,East,2026-03-21
+ORD00397,RS017,Beauty & Personal Care,Beauty & Personal Care Item 369,1,714.26,2026-05-02,May,Returned,714.26,Patna Reseller 5,Patna,East,2026-02-19
+ORD00398,RS023,Beauty & Personal Care,Beauty & Personal Care Item 255,2,497.99,2026-05-03,May,Delivered,995.98,Pune Reseller 5,Pune,West,2026-01-25
+ORD00399,RS022,Kids Wear,Kids Wear Item 694,2,357.12,2026-05-19,May,Pending,714.24,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00400,RS021,Western Wear,Western Wear Item 101,4,1064.05,2026-05-14,May,Delivered,4256.2,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00401,RS009,Ethnic Wear,Ethnic Wear Item 457,2,1220.54,2026-05-23,May,Delivered,2441.08,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00402,RS012,Western Wear,Western Wear Item 26,2,1082.73,2026-05-17,May,Delivered,2165.46,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00403,RS016,Ethnic Wear,Ethnic Wear Item 748,4,856.57,2026-05-04,May,Returned,3426.28,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00404,RS005,Western Wear,Western Wear Item 488,2,674.91,2026-05-17,May,Delivered,1349.82,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00405,RS004,Western Wear,Western Wear Item 728,1,1010.93,2026-05-10,May,Delivered,1010.93,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00406,RS004,Ethnic Wear,Ethnic Wear Item 759,1,776.39,2026-05-26,May,Delivered,776.39,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00407,RS008,Western Wear,Western Wear Item 238,1,873.31,2026-05-14,May,Pending,873.31,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00408,RS013,Kids Wear,Kids Wear Item 629,2,370.15,2026-05-13,May,Delivered,740.3,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00409,RS007,Western Wear,Western Wear Item 771,1,757.08,2026-05-07,May,Delivered,757.08,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00410,RS023,Home & Kitchen,Home & Kitchen Item 375,1,311.61,2026-05-28,May,Delivered,311.61,Pune Reseller 5,Pune,West,2026-01-25
+ORD00411,RS011,Ethnic Wear,Ethnic Wear Item 655,2,524.35,2026-05-16,May,Delivered,1048.7,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00412,RS011,Kids Wear,Kids Wear Item 469,2,646.35,2026-05-12,May,Delivered,1292.7,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00413,RS020,Ethnic Wear,Ethnic Wear Item 87,3,1139.95,2026-05-30,May,Delivered,3419.8500000000004,Pune Reseller 2,Pune,West,2026-01-23
+ORD00414,RS022,Ethnic Wear,Ethnic Wear Item 145,1,528.65,2026-05-06,May,Delivered,528.65,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00415,RS017,Western Wear,Western Wear Item 651,2,915.6,2026-05-14,May,Delivered,1831.2,Patna Reseller 5,Patna,East,2026-02-19
+ORD00416,RS018,Kids Wear,Kids Wear Item 296,4,668.42,2026-05-18,May,Delivered,2673.68,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00417,RS005,Ethnic Wear,Ethnic Wear Item 10,2,1325.18,2026-05-28,May,Delivered,2650.36,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00418,RS016,Ethnic Wear,Ethnic Wear Item 419,4,1295.74,2026-05-17,May,Delivered,5182.96,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00419,RS022,Western Wear,Western Wear Item 32,1,1023.64,2026-05-06,May,Delivered,1023.64,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00420,RS008,Ethnic Wear,Ethnic Wear Item 580,1,701.34,2026-05-06,May,Returned,701.34,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00421,RS016,Kids Wear,Kids Wear Item 376,1,322.59,2026-05-25,May,Delivered,322.59,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00422,RS018,Home & Kitchen,Home & Kitchen Item 436,2,273.9,2026-05-18,May,Delivered,547.8,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00423,RS004,Home & Kitchen,Home & Kitchen Item 461,1,1375.61,2026-05-28,May,Pending,1375.61,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00424,RS009,Western Wear,Western Wear Item 243,1,1124.89,2026-05-04,May,Returned,1124.89,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00425,RS007,Home & Kitchen,Home & Kitchen Item 439,1,1257.26,2026-05-23,May,Delivered,1257.26,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00426,RS006,Kids Wear,Kids Wear Item 360,3,759.15,2026-05-26,May,Delivered,2277.45,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00427,RS018,Ethnic Wear,Ethnic Wear Item 587,1,991.65,2026-05-23,May,Delivered,991.65,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00428,RS009,Beauty & Personal Care,Beauty & Personal Care Item 986,3,483.37,2026-05-27,May,Delivered,1450.1100000000001,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00429,RS014,Beauty & Personal Care,Beauty & Personal Care Item 136,3,794.12,2026-05-05,May,Returned,2382.36,Patna Reseller 2,Patna,East,2026-03-21
+ORD00430,RS008,Ethnic Wear,Ethnic Wear Item 502,1,753.31,2026-05-27,May,Delivered,753.31,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00431,RS005,Kids Wear,Kids Wear Item 814,1,423.67,2026-05-15,May,Delivered,423.67,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00432,RS003,Western Wear,Western Wear Item 974,2,1061.31,2026-05-29,May,Delivered,2122.62,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00433,RS016,Ethnic Wear,Ethnic Wear Item 996,2,401.72,2026-05-24,May,Delivered,803.44,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00434,RS015,Kids Wear,Kids Wear Item 224,3,702.24,2026-05-26,May,Delivered,2106.7200000000003,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00435,RS014,Home & Kitchen,Home & Kitchen Item 592,1,1089.49,2026-05-10,May,Delivered,1089.49,Patna Reseller 2,Patna,East,2026-03-21
+ORD00436,RS005,Kids Wear,Kids Wear Item 48,1,564.47,2026-05-22,May,Returned,564.47,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00437,RS004,Kids Wear,Kids Wear Item 452,1,792.86,2026-05-30,May,Cancelled,792.86,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00438,RS015,Ethnic Wear,Ethnic Wear Item 904,1,1452.83,2026-05-23,May,Cancelled,1452.83,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00439,RS021,Ethnic Wear,Ethnic Wear Item 257,3,1360.87,2026-05-03,May,Delivered,4082.6099999999997,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00440,RS003,Western Wear,Western Wear Item 744,1,1207.61,2026-05-13,May,Delivered,1207.61,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00441,RS023,Home & Kitchen,Home & Kitchen Item 489,1,971.62,2026-05-04,May,Delivered,971.62,Pune Reseller 5,Pune,West,2026-01-25
+ORD00442,RS003,Ethnic Wear,Ethnic Wear Item 352,2,647.81,2026-05-01,May,Delivered,1295.62,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00443,RS004,Beauty & Personal Care,Beauty & Personal Care Item 92,1,423.5,2026-05-03,May,Delivered,423.5,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00444,RS004,Ethnic Wear,Ethnic Wear Item 772,1,803.32,2026-05-13,May,Returned,803.32,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00445,RS005,Kids Wear,Kids Wear Item 666,1,689.14,2026-05-19,May,Delivered,689.14,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00446,RS006,Western Wear,Western Wear Item 631,2,1035.31,2026-05-05,May,Cancelled,2070.62,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00447,RS022,Western Wear,Western Wear Item 604,3,555.38,2026-05-05,May,Returned,1666.1399999999999,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00448,RS013,Western Wear,Western Wear Item 87,2,756.92,2026-05-08,May,Delivered,1513.84,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00449,RS008,Kids Wear,Kids Wear Item 28,2,639.01,2026-05-25,May,Cancelled,1278.02,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00450,RS022,Beauty & Personal Care,Beauty & Personal Care Item 303,2,282.54,2026-05-07,May,Returned,565.08,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00451,RS021,Ethnic Wear,Ethnic Wear Item 247,4,1386.7,2026-05-16,May,Delivered,5546.8,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00452,RS016,Kids Wear,Kids Wear Item 957,3,295.16,2026-05-01,May,Pending,885.48,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00453,RS011,Ethnic Wear,Ethnic Wear Item 177,2,1345.9,2026-05-12,May,Delivered,2691.8,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00454,RS016,Beauty & Personal Care,Beauty & Personal Care Item 221,1,649.74,2026-05-03,May,Delivered,649.74,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00455,RS002,Beauty & Personal Care,Beauty & Personal Care Item 514,1,765.64,2026-05-10,May,Delivered,765.64,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00456,RS014,Western Wear,Western Wear Item 285,2,731.16,2026-05-18,May,Delivered,1462.32,Patna Reseller 2,Patna,East,2026-03-21
+ORD00457,RS003,Ethnic Wear,Ethnic Wear Item 335,1,961.44,2026-05-26,May,Delivered,961.44,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00458,RS013,Kids Wear,Kids Wear Item 716,2,745.1,2026-05-21,May,Delivered,1490.2,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00459,RS014,Home & Kitchen,Home & Kitchen Item 119,1,1722.64,2026-05-03,May,Cancelled,1722.64,Patna Reseller 2,Patna,East,2026-03-21
+ORD00460,RS015,Kids Wear,Kids Wear Item 123,2,284.77,2026-05-22,May,Returned,569.54,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00461,RS001,Home & Kitchen,Home & Kitchen Item 530,1,1461.7,2026-05-31,May,Delivered,1461.7,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00462,RS009,Ethnic Wear,Ethnic Wear Item 121,2,538.62,2026-05-09,May,Returned,1077.24,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00463,RS001,Ethnic Wear,Ethnic Wear Item 591,1,871.26,2026-05-09,May,Returned,871.26,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00464,RS021,Ethnic Wear,Ethnic Wear Item 171,1,899.72,2026-05-16,May,Cancelled,899.72,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00465,RS012,Ethnic Wear,Ethnic Wear Item 234,3,1249.66,2026-05-22,May,Returned,3748.9800000000005,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00466,RS017,Ethnic Wear,Ethnic Wear Item 393,1,1343.56,2026-05-02,May,Delivered,1343.56,Patna Reseller 5,Patna,East,2026-02-19
+ORD00467,RS005,Ethnic Wear,Ethnic Wear Item 759,1,1455.38,2026-05-26,May,Cancelled,1455.38,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00468,RS021,Western Wear,Western Wear Item 846,1,654.71,2026-05-24,May,Delivered,654.71,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00469,RS003,Kids Wear,Kids Wear Item 824,2,326.61,2026-05-02,May,Delivered,653.22,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00470,RS017,Beauty & Personal Care,Beauty & Personal Care Item 793,1,769.15,2026-05-15,May,Cancelled,769.15,Patna Reseller 5,Patna,East,2026-02-19
+ORD00471,RS010,Ethnic Wear,Ethnic Wear Item 804,1,1007.4,2026-05-07,May,Delivered,1007.4,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00472,RS010,Home & Kitchen,Home & Kitchen Item 795,1,635.65,2026-05-16,May,Pending,635.65,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00473,RS007,Home & Kitchen,Home & Kitchen Item 420,2,1182.81,2026-05-05,May,Delivered,2365.62,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00474,RS001,Ethnic Wear,Ethnic Wear Item 344,3,780.07,2026-05-29,May,Delivered,2340.21,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00475,RS001,Home & Kitchen,Home & Kitchen Item 543,2,876.29,2026-05-10,May,Delivered,1752.58,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00476,RS008,Western Wear,Western Wear Item 96,4,1262.13,2026-05-05,May,Returned,5048.52,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00477,RS002,Beauty & Personal Care,Beauty & Personal Care Item 470,1,732.24,2026-05-23,May,Cancelled,732.24,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00478,RS003,Kids Wear,Kids Wear Item 582,2,577.53,2026-05-13,May,Delivered,1155.06,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00479,RS002,Western Wear,Western Wear Item 949,1,1265.01,2026-05-09,May,Cancelled,1265.01,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00480,RS013,Home & Kitchen,Home & Kitchen Item 967,1,1522.64,2026-05-09,May,Delivered,1522.64,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00481,RS007,Ethnic Wear,Ethnic Wear Item 478,1,1246.16,2026-05-04,May,Delivered,1246.16,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00482,RS011,Western Wear,Western Wear Item 475,4,858.13,2026-05-07,May,Delivered,3432.52,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00483,RS009,Beauty & Personal Care,Beauty & Personal Care Item 714,3,207.77,2026-05-10,May,Returned,623.3100000000001,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00484,RS020,Ethnic Wear,Ethnic Wear Item 992,1,1318.52,2026-05-03,May,Returned,1318.52,Pune Reseller 2,Pune,West,2026-01-23
+ORD00485,RS012,Western Wear,Western Wear Item 32,1,395.5,2026-05-27,May,Pending,395.5,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00486,RS013,Beauty & Personal Care,Beauty & Personal Care Item 824,2,510.37,2026-05-04,May,Delivered,1020.74,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00487,RS005,Ethnic Wear,Ethnic Wear Item 844,2,466.84,2026-05-08,May,Delivered,933.68,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00488,RS013,Western Wear,Western Wear Item 940,2,947.78,2026-05-19,May,Delivered,1895.56,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00489,RS003,Ethnic Wear,Ethnic Wear Item 95,3,469.92,2026-05-15,May,Returned,1409.76,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00490,RS011,Ethnic Wear,Ethnic Wear Item 842,1,1435.51,2026-05-30,May,Delivered,1435.51,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00491,RS013,Western Wear,Western Wear Item 192,1,712.59,2026-05-12,May,Delivered,712.59,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00492,RS009,Ethnic Wear,Ethnic Wear Item 663,1,1370.77,2026-05-20,May,Delivered,1370.77,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00493,RS010,Western Wear,Western Wear Item 141,1,1187.64,2026-05-03,May,Delivered,1187.64,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00494,RS014,Ethnic Wear,Ethnic Wear Item 557,1,1372.12,2026-05-21,May,Pending,1372.12,Patna Reseller 2,Patna,East,2026-03-21
+ORD00495,RS001,Beauty & Personal Care,Beauty & Personal Care Item 353,1,657.25,2026-05-18,May,Returned,657.25,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00496,RS019,Western Wear,Western Wear Item 31,1,717.96,2026-05-11,May,Delivered,717.96,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00497,RS009,Ethnic Wear,Ethnic Wear Item 239,1,1489.68,2026-05-25,May,Delivered,1489.68,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00498,RS006,Ethnic Wear,Ethnic Wear Item 755,1,1121.55,2026-05-27,May,Returned,1121.55,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00499,RS002,Home & Kitchen,Home & Kitchen Item 958,2,1905.04,2026-05-26,May,Delivered,3810.08,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00500,RS006,Ethnic Wear,Ethnic Wear Item 606,3,1050.77,2026-05-23,May,Delivered,3152.31,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00501,RS001,Home & Kitchen,Home & Kitchen Item 193,2,832.03,2026-05-05,May,Delivered,1664.06,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00502,RS016,Kids Wear,Kids Wear Item 225,1,363.11,2026-05-02,May,Delivered,363.11,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00503,RS001,Western Wear,Western Wear Item 349,3,349.65,2026-05-07,May,Returned,1048.9499999999998,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00504,RS023,Ethnic Wear,Ethnic Wear Item 601,3,1281.67,2026-05-02,May,Delivered,3845.01,Pune Reseller 5,Pune,West,2026-01-25
+ORD00505,RS023,Beauty & Personal Care,Beauty & Personal Care Item 75,3,652.34,2026-05-28,May,Delivered,1957.02,Pune Reseller 5,Pune,West,2026-01-25
+ORD00506,RS012,Home & Kitchen,Home & Kitchen Item 140,2,1390.85,2026-05-11,May,Delivered,2781.7,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00507,RS006,Home & Kitchen,Home & Kitchen Item 179,2,985.36,2026-05-16,May,Delivered,1970.72,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00508,RS023,Beauty & Personal Care,Beauty & Personal Care Item 682,3,599.81,2026-05-26,May,Delivered,1799.4299999999998,Pune Reseller 5,Pune,West,2026-01-25
+ORD00509,RS019,Home & Kitchen,Home & Kitchen Item 747,2,880.09,2026-05-10,May,Delivered,1760.18,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00510,RS001,Beauty & Personal Care,Beauty & Personal Care Item 34,1,765.65,2026-05-25,May,Pending,765.65,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00511,RS006,Kids Wear,Kids Wear Item 107,4,847.67,2026-05-08,May,Delivered,3390.68,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00512,RS016,Ethnic Wear,Ethnic Wear Item 907,1,1218.88,2026-05-11,May,Delivered,1218.88,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00513,RS003,Home & Kitchen,Home & Kitchen Item 272,2,1405.04,2026-05-11,May,Delivered,2810.08,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00514,RS007,Ethnic Wear,Ethnic Wear Item 50,1,473.57,2026-05-04,May,Returned,473.57,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00515,RS013,Western Wear,Western Wear Item 388,1,747.67,2026-05-14,May,Delivered,747.67,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00516,RS012,Kids Wear,Kids Wear Item 777,1,314.93,2026-05-28,May,Delivered,314.93,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00517,RS022,Ethnic Wear,Ethnic Wear Item 327,2,895.42,2026-05-02,May,Delivered,1790.84,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00518,RS009,Beauty & Personal Care,Beauty & Personal Care Item 77,1,197.23,2026-05-13,May,Delivered,197.23,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00519,RS018,Beauty & Personal Care,Beauty & Personal Care Item 722,1,784.73,2026-05-20,May,Cancelled,784.73,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00520,RS001,Western Wear,Western Wear Item 104,2,969.95,2026-05-14,May,Delivered,1939.9,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00521,RS011,Ethnic Wear,Ethnic Wear Item 554,2,607.98,2026-05-24,May,Cancelled,1215.96,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00522,RS009,Kids Wear,Kids Wear Item 861,1,442.31,2026-05-13,May,Delivered,442.31,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00523,RS016,Ethnic Wear,Ethnic Wear Item 641,1,795.91,2026-05-10,May,Returned,795.91,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00524,RS020,Western Wear,Western Wear Item 84,1,441.14,2026-05-21,May,Delivered,441.14,Pune Reseller 2,Pune,West,2026-01-23
+ORD00525,RS016,Beauty & Personal Care,Beauty & Personal Care Item 272,1,349.43,2026-05-16,May,Cancelled,349.43,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00526,RS003,Kids Wear,Kids Wear Item 457,1,500.89,2026-05-13,May,Delivered,500.89,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00527,RS002,Ethnic Wear,Ethnic Wear Item 155,1,910.56,2026-05-09,May,Delivered,910.56,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00528,RS023,Kids Wear,Kids Wear Item 775,1,304.71,2026-05-18,May,Delivered,304.71,Pune Reseller 5,Pune,West,2026-01-25
+ORD00529,RS019,Ethnic Wear,Ethnic Wear Item 549,1,466.08,2026-05-17,May,Delivered,466.08,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00530,RS022,Beauty & Personal Care,Beauty & Personal Care Item 405,3,457.64,2026-05-16,May,Delivered,1372.92,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00531,RS023,Ethnic Wear,Ethnic Wear Item 636,1,1027.34,2026-05-19,May,Delivered,1027.34,Pune Reseller 5,Pune,West,2026-01-25
+ORD00532,RS005,Ethnic Wear,Ethnic Wear Item 828,1,1231.91,2026-05-06,May,Pending,1231.91,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00533,RS007,Ethnic Wear,Ethnic Wear Item 843,4,864.71,2026-05-14,May,Delivered,3458.84,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00534,RS021,Ethnic Wear,Ethnic Wear Item 69,1,1053.55,2026-05-24,May,Cancelled,1053.55,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00535,RS003,Western Wear,Western Wear Item 940,1,726.49,2026-05-09,May,Delivered,726.49,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00536,RS001,Home & Kitchen,Home & Kitchen Item 154,1,1320.5,2026-05-14,May,Delivered,1320.5,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00537,RS005,Kids Wear,Kids Wear Item 577,4,627.74,2026-05-04,May,Cancelled,2510.96,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00538,RS004,Home & Kitchen,Home & Kitchen Item 393,3,1760.46,2026-05-29,May,Delivered,5281.38,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00539,RS021,Western Wear,Western Wear Item 634,1,927.51,2026-05-09,May,Delivered,927.51,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00540,RS020,Kids Wear,Kids Wear Item 244,1,510.12,2026-05-29,May,Delivered,510.12,Pune Reseller 2,Pune,West,2026-01-23
+ORD00541,RS002,Home & Kitchen,Home & Kitchen Item 813,3,1856.5,2026-05-01,May,Delivered,5569.5,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00542,RS010,Ethnic Wear,Ethnic Wear Item 890,3,1326.13,2026-05-22,May,Delivered,3978.3900000000003,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00543,RS008,Ethnic Wear,Ethnic Wear Item 747,1,1470.64,2026-05-27,May,Delivered,1470.64,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00544,RS014,Kids Wear,Kids Wear Item 759,1,307.04,2026-05-30,May,Returned,307.04,Patna Reseller 2,Patna,East,2026-03-21
+ORD00545,RS016,Home & Kitchen,Home & Kitchen Item 68,3,1759.94,2026-05-17,May,Returned,5279.82,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00546,RS010,Home & Kitchen,Home & Kitchen Item 30,2,925.09,2026-05-17,May,Cancelled,1850.18,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00547,RS006,Ethnic Wear,Ethnic Wear Item 52,3,1315.22,2026-05-08,May,Delivered,3945.66,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00548,RS012,Home & Kitchen,Home & Kitchen Item 946,3,692.16,2026-05-17,May,Delivered,2076.48,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00549,RS004,Kids Wear,Kids Wear Item 892,1,406.26,2026-05-15,May,Delivered,406.26,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00550,RS016,Kids Wear,Kids Wear Item 851,1,476.34,2026-05-29,May,Delivered,476.34,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00551,RS023,Ethnic Wear,Ethnic Wear Item 989,1,429.2,2026-05-28,May,Delivered,429.2,Pune Reseller 5,Pune,West,2026-01-25
+ORD00552,RS007,Beauty & Personal Care,Beauty & Personal Care Item 526,2,569.8,2026-05-09,May,Delivered,1139.6,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00553,RS001,Beauty & Personal Care,Beauty & Personal Care Item 663,2,777.64,2026-05-16,May,Cancelled,1555.28,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00554,RS006,Kids Wear,Kids Wear Item 730,1,254.5,2026-05-26,May,Cancelled,254.5,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00555,RS023,Kids Wear,Kids Wear Item 224,1,524.47,2026-05-12,May,Delivered,524.47,Pune Reseller 5,Pune,West,2026-01-25
+ORD00556,RS015,Ethnic Wear,Ethnic Wear Item 524,2,971.7,2026-05-19,May,Delivered,1943.4,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00557,RS022,Beauty & Personal Care,Beauty & Personal Care Item 306,2,694.6,2026-05-20,May,Delivered,1389.2,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00558,RS022,Ethnic Wear,Ethnic Wear Item 284,4,469.22,2026-05-21,May,Delivered,1876.88,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00559,RS009,Kids Wear,Kids Wear Item 784,2,867.92,2026-05-07,May,Delivered,1735.84,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00560,RS008,Beauty & Personal Care,Beauty & Personal Care Item 328,3,672.53,2026-05-20,May,Delivered,2017.59,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00561,RS022,Ethnic Wear,Ethnic Wear Item 429,1,427.0,2026-05-10,May,Delivered,427.0,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00562,RS013,Western Wear,Western Wear Item 352,2,382.55,2026-05-19,May,Returned,765.1,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00563,RS023,Ethnic Wear,Ethnic Wear Item 368,2,987.1,2026-05-30,May,Cancelled,1974.2,Pune Reseller 5,Pune,West,2026-01-25
+ORD00564,RS017,Ethnic Wear,Ethnic Wear Item 100,2,585.99,2026-05-18,May,Delivered,1171.98,Patna Reseller 5,Patna,East,2026-02-19
+ORD00565,RS016,Ethnic Wear,Ethnic Wear Item 970,3,683.52,2026-05-25,May,Cancelled,2050.56,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00566,RS022,Beauty & Personal Care,Beauty & Personal Care Item 315,1,574.38,2026-05-08,May,Returned,574.38,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00567,RS014,Home & Kitchen,Home & Kitchen Item 121,1,795.37,2026-05-10,May,Delivered,795.37,Patna Reseller 2,Patna,East,2026-03-21
+ORD00568,RS016,Ethnic Wear,Ethnic Wear Item 911,2,1096.84,2026-05-20,May,Delivered,2193.68,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00569,RS007,Western Wear,Western Wear Item 892,1,1173.12,2026-05-10,May,Delivered,1173.12,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00570,RS005,Ethnic Wear,Ethnic Wear Item 469,1,619.33,2026-05-19,May,Cancelled,619.33,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00571,RS005,Ethnic Wear,Ethnic Wear Item 182,2,1186.24,2026-05-16,May,Delivered,2372.48,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00572,RS011,Kids Wear,Kids Wear Item 591,1,252.06,2026-05-25,May,Returned,252.06,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00573,RS006,Western Wear,Western Wear Item 440,1,1074.39,2026-05-20,May,Delivered,1074.39,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00574,RS013,Western Wear,Western Wear Item 383,1,802.53,2026-05-18,May,Delivered,802.53,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00575,RS001,Beauty & Personal Care,Beauty & Personal Care Item 642,1,640.95,2026-05-01,May,Delivered,640.95,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00576,RS008,Ethnic Wear,Ethnic Wear Item 603,1,1363.68,2026-05-04,May,Delivered,1363.68,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00577,RS010,Ethnic Wear,Ethnic Wear Item 533,1,1305.23,2026-05-10,May,Delivered,1305.23,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00578,RS020,Western Wear,Western Wear Item 924,2,760.98,2026-05-05,May,Delivered,1521.96,Pune Reseller 2,Pune,West,2026-01-23
+ORD00579,RS016,Western Wear,Western Wear Item 20,4,528.0,2026-05-30,May,Returned,2112.0,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00580,RS008,Ethnic Wear,Ethnic Wear Item 174,1,1482.37,2026-05-01,May,Delivered,1482.37,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00581,RS004,Western Wear,Western Wear Item 790,1,967.01,2026-05-29,May,Delivered,967.01,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00582,RS018,Kids Wear,Kids Wear Item 21,1,635.05,2026-05-04,May,Delivered,635.05,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00583,RS002,Kids Wear,Kids Wear Item 719,1,519.9,2026-05-18,May,Delivered,519.9,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00584,RS005,Ethnic Wear,Ethnic Wear Item 679,1,1153.31,2026-05-14,May,Delivered,1153.31,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00585,RS017,Ethnic Wear,Ethnic Wear Item 524,1,1065.2,2026-05-27,May,Cancelled,1065.2,Patna Reseller 5,Patna,East,2026-02-19
+ORD00586,RS020,Ethnic Wear,Ethnic Wear Item 797,1,524.41,2026-05-07,May,Delivered,524.41,Pune Reseller 2,Pune,West,2026-01-23
+ORD00587,RS009,Home & Kitchen,Home & Kitchen Item 41,1,1950.62,2026-05-14,May,Delivered,1950.62,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00588,RS018,Western Wear,Western Wear Item 14,4,546.31,2026-05-11,May,Delivered,2185.24,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00589,RS022,Ethnic Wear,Ethnic Wear Item 93,2,520.47,2026-05-16,May,Delivered,1040.94,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00590,RS017,Ethnic Wear,Ethnic Wear Item 304,3,1194.93,2026-05-21,May,Delivered,3584.79,Patna Reseller 5,Patna,East,2026-02-19
+ORD00591,RS009,Western Wear,Western Wear Item 369,1,443.82,2026-05-02,May,Cancelled,443.82,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00592,RS022,Ethnic Wear,Ethnic Wear Item 10,1,1211.39,2026-05-25,May,Cancelled,1211.39,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00593,RS005,Kids Wear,Kids Wear Item 275,1,359.83,2026-05-15,May,Pending,359.83,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00594,RS003,Western Wear,Western Wear Item 279,1,674.59,2026-05-13,May,Pending,674.59,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00595,RS013,Kids Wear,Kids Wear Item 116,1,559.86,2026-05-29,May,Returned,559.86,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00596,RS005,Kids Wear,Kids Wear Item 934,4,287.12,2026-05-06,May,Delivered,1148.48,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00597,RS019,Western Wear,Western Wear Item 368,1,889.5,2026-05-20,May,Delivered,889.5,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00598,RS020,Ethnic Wear,Ethnic Wear Item 943,3,1151.91,2026-05-29,May,Delivered,3455.7300000000005,Pune Reseller 2,Pune,West,2026-01-23
+ORD00599,RS016,Ethnic Wear,Ethnic Wear Item 13,1,851.41,2026-05-09,May,Delivered,851.41,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00600,RS023,Beauty & Personal Care,Beauty & Personal Care Item 979,2,490.13,2026-05-24,May,Delivered,980.26,Pune Reseller 5,Pune,West,2026-01-25
+ORD00601,RS022,Beauty & Personal Care,Beauty & Personal Care Item 678,2,486.41,2026-06-20,June,Delivered,972.82,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00602,RS008,Kids Wear,Kids Wear Item 572,2,680.41,2026-06-05,June,Returned,1360.82,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00603,RS020,Ethnic Wear,Ethnic Wear Item 508,1,1106.74,2026-06-28,June,Delivered,1106.74,Pune Reseller 2,Pune,West,2026-01-23
+ORD00604,RS006,Ethnic Wear,Ethnic Wear Item 229,1,939.81,2026-06-09,June,Delivered,939.81,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00605,RS018,Home & Kitchen,Home & Kitchen Item 587,1,924.9,2026-06-15,June,Delivered,924.9,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00606,RS015,Ethnic Wear,Ethnic Wear Item 19,1,947.3,2026-06-16,June,Returned,947.3,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00607,RS004,Kids Wear,Kids Wear Item 619,1,272.29,2026-06-27,June,Delivered,272.29,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00608,RS020,Home & Kitchen,Home & Kitchen Item 974,2,1801.2,2026-06-21,June,Delivered,3602.4,Pune Reseller 2,Pune,West,2026-01-23
+ORD00609,RS011,Western Wear,Western Wear Item 786,1,400.56,2026-06-15,June,Delivered,400.56,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00610,RS020,Kids Wear,Kids Wear Item 778,1,714.83,2026-06-15,June,Delivered,714.83,Pune Reseller 2,Pune,West,2026-01-23
+ORD00611,RS022,Western Wear,Western Wear Item 535,3,673.29,2026-06-26,June,Delivered,2019.87,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00612,RS012,Home & Kitchen,Home & Kitchen Item 761,1,281.4,2026-06-05,June,Returned,281.4,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00613,RS014,Ethnic Wear,Ethnic Wear Item 221,1,1070.94,2026-06-30,June,Cancelled,1070.94,Patna Reseller 2,Patna,East,2026-03-21
+ORD00614,RS015,Beauty & Personal Care,Beauty & Personal Care Item 949,1,272.88,2026-06-25,June,Delivered,272.88,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00615,RS021,Beauty & Personal Care,Beauty & Personal Care Item 604,2,531.73,2026-06-15,June,Delivered,1063.46,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00616,RS017,Ethnic Wear,Ethnic Wear Item 444,1,947.71,2026-06-02,June,Delivered,947.71,Patna Reseller 5,Patna,East,2026-02-19
+ORD00617,RS019,Kids Wear,Kids Wear Item 178,3,579.42,2026-06-06,June,Delivered,1738.2599999999998,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00618,RS005,Ethnic Wear,Ethnic Wear Item 394,2,1122.27,2026-06-11,June,Delivered,2244.54,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00619,RS014,Beauty & Personal Care,Beauty & Personal Care Item 352,2,744.34,2026-06-09,June,Delivered,1488.68,Patna Reseller 2,Patna,East,2026-03-21
+ORD00620,RS010,Kids Wear,Kids Wear Item 525,1,335.69,2026-06-23,June,Cancelled,335.69,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00621,RS010,Beauty & Personal Care,Beauty & Personal Care Item 648,1,505.07,2026-06-24,June,Cancelled,505.07,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00622,RS007,Western Wear,Western Wear Item 136,1,941.96,2026-06-12,June,Cancelled,941.96,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00623,RS023,Home & Kitchen,Home & Kitchen Item 728,1,1923.99,2026-06-23,June,Delivered,1923.99,Pune Reseller 5,Pune,West,2026-01-25
+ORD00624,RS004,Home & Kitchen,Home & Kitchen Item 691,2,1211.1,2026-06-22,June,Returned,2422.2,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00625,RS018,Western Wear,Western Wear Item 391,3,1153.94,2026-06-17,June,Delivered,3461.82,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00626,RS005,Ethnic Wear,Ethnic Wear Item 294,1,461.27,2026-06-26,June,Delivered,461.27,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00627,RS022,Western Wear,Western Wear Item 555,2,1146.41,2026-06-10,June,Delivered,2292.82,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00628,RS002,Western Wear,Western Wear Item 886,2,778.96,2026-06-22,June,Returned,1557.92,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00629,RS008,Home & Kitchen,Home & Kitchen Item 713,1,1209.29,2026-06-26,June,Returned,1209.29,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00630,RS010,Home & Kitchen,Home & Kitchen Item 702,1,283.56,2026-06-14,June,Pending,283.56,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00631,RS011,Beauty & Personal Care,Beauty & Personal Care Item 800,2,183.97,2026-06-07,June,Delivered,367.94,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00632,RS015,Beauty & Personal Care,Beauty & Personal Care Item 603,2,741.47,2026-06-21,June,Delivered,1482.94,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00633,RS018,Home & Kitchen,Home & Kitchen Item 182,2,552.64,2026-06-07,June,Delivered,1105.28,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00634,RS022,Ethnic Wear,Ethnic Wear Item 439,2,1457.72,2026-06-04,June,Delivered,2915.44,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00635,RS009,Kids Wear,Kids Wear Item 478,2,333.54,2026-06-09,June,Delivered,667.08,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00636,RS023,Beauty & Personal Care,Beauty & Personal Care Item 955,3,174.96,2026-06-20,June,Delivered,524.88,Pune Reseller 5,Pune,West,2026-01-25
+ORD00637,RS021,Home & Kitchen,Home & Kitchen Item 75,1,1390.4,2026-06-19,June,Delivered,1390.4,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00638,RS023,Western Wear,Western Wear Item 164,1,557.96,2026-06-03,June,Returned,557.96,Pune Reseller 5,Pune,West,2026-01-25
+ORD00639,RS014,Kids Wear,Kids Wear Item 340,1,511.22,2026-06-29,June,Delivered,511.22,Patna Reseller 2,Patna,East,2026-03-21
+ORD00640,RS011,Western Wear,Western Wear Item 575,2,556.52,2026-06-17,June,Delivered,1113.04,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00641,RS021,Ethnic Wear,Ethnic Wear Item 941,1,1134.83,2026-06-29,June,Delivered,1134.83,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00642,RS020,Western Wear,Western Wear Item 968,3,386.88,2026-06-13,June,Cancelled,1160.6399999999999,Pune Reseller 2,Pune,West,2026-01-23
+ORD00643,RS004,Western Wear,Western Wear Item 789,1,862.23,2026-06-30,June,Delivered,862.23,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00644,RS012,Kids Wear,Kids Wear Item 198,1,579.68,2026-06-10,June,Cancelled,579.68,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00645,RS011,Kids Wear,Kids Wear Item 8,1,865.34,2026-06-25,June,Delivered,865.34,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00646,RS021,Ethnic Wear,Ethnic Wear Item 856,2,1136.37,2026-06-28,June,Delivered,2272.74,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00647,RS004,Western Wear,Western Wear Item 663,3,1136.31,2026-06-24,June,Returned,3408.93,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00648,RS003,Home & Kitchen,Home & Kitchen Item 76,1,475.76,2026-06-11,June,Delivered,475.76,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00649,RS002,Ethnic Wear,Ethnic Wear Item 265,1,676.1,2026-06-27,June,Delivered,676.1,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00650,RS014,Western Wear,Western Wear Item 122,1,947.71,2026-06-01,June,Delivered,947.71,Patna Reseller 2,Patna,East,2026-03-21
+ORD00651,RS018,Ethnic Wear,Ethnic Wear Item 718,1,1191.31,2026-06-24,June,Delivered,1191.31,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00652,RS003,Western Wear,Western Wear Item 89,1,826.7,2026-06-22,June,Delivered,826.7,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00653,RS010,Home & Kitchen,Home & Kitchen Item 161,1,986.82,2026-06-22,June,Delivered,986.82,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00654,RS018,Western Wear,Western Wear Item 984,2,1058.42,2026-06-28,June,Delivered,2116.84,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00655,RS021,Ethnic Wear,Ethnic Wear Item 664,3,1144.02,2026-06-26,June,Cancelled,3432.06,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00656,RS012,Beauty & Personal Care,Beauty & Personal Care Item 6,3,156.25,2026-06-05,June,Delivered,468.75,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00657,RS019,Kids Wear,Kids Wear Item 760,4,598.15,2026-06-10,June,Delivered,2392.6,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00658,RS012,Western Wear,Western Wear Item 227,3,1209.35,2026-06-05,June,Delivered,3628.0499999999997,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00659,RS020,Beauty & Personal Care,Beauty & Personal Care Item 56,1,275.31,2026-06-26,June,Delivered,275.31,Pune Reseller 2,Pune,West,2026-01-23
+ORD00660,RS018,Kids Wear,Kids Wear Item 203,1,606.28,2026-06-03,June,Delivered,606.28,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00661,RS019,Kids Wear,Kids Wear Item 292,1,464.05,2026-06-21,June,Delivered,464.05,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00662,RS020,Ethnic Wear,Ethnic Wear Item 314,1,611.85,2026-06-11,June,Delivered,611.85,Pune Reseller 2,Pune,West,2026-01-23
+ORD00663,RS023,Kids Wear,Kids Wear Item 173,1,616.61,2026-06-11,June,Pending,616.61,Pune Reseller 5,Pune,West,2026-01-25
+ORD00664,RS001,Western Wear,Western Wear Item 861,2,1095.38,2026-06-21,June,Delivered,2190.76,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00665,RS012,Ethnic Wear,Ethnic Wear Item 794,3,1205.27,2026-06-15,June,Delivered,3615.81,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00666,RS010,Kids Wear,Kids Wear Item 880,2,319.74,2026-06-03,June,Returned,639.48,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00667,RS005,Beauty & Personal Care,Beauty & Personal Care Item 78,2,276.68,2026-06-21,June,Delivered,553.36,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00668,RS001,Beauty & Personal Care,Beauty & Personal Care Item 605,3,559.56,2026-06-19,June,Delivered,1678.6799999999998,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00669,RS007,Beauty & Personal Care,Beauty & Personal Care Item 794,1,507.54,2026-06-18,June,Delivered,507.54,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00670,RS005,Western Wear,Western Wear Item 138,2,561.14,2026-06-24,June,Cancelled,1122.28,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00671,RS015,Kids Wear,Kids Wear Item 869,1,307.86,2026-06-01,June,Delivered,307.86,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00672,RS020,Home & Kitchen,Home & Kitchen Item 972,1,1561.97,2026-06-06,June,Delivered,1561.97,Pune Reseller 2,Pune,West,2026-01-23
+ORD00673,RS019,Home & Kitchen,Home & Kitchen Item 42,2,1940.92,2026-06-16,June,Cancelled,3881.84,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00674,RS008,Home & Kitchen,Home & Kitchen Item 212,1,616.15,2026-06-08,June,Delivered,616.15,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00675,RS017,Beauty & Personal Care,Beauty & Personal Care Item 41,1,383.81,2026-06-15,June,Cancelled,383.81,Patna Reseller 5,Patna,East,2026-02-19
+ORD00676,RS021,Western Wear,Western Wear Item 760,1,1017.55,2026-06-27,June,Delivered,1017.55,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00677,RS009,Kids Wear,Kids Wear Item 670,1,619.6,2026-06-13,June,Delivered,619.6,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00678,RS003,Kids Wear,Kids Wear Item 837,3,493.61,2026-06-17,June,Delivered,1480.83,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00679,RS012,Kids Wear,Kids Wear Item 451,2,562.37,2026-06-17,June,Cancelled,1124.74,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00680,RS006,Western Wear,Western Wear Item 371,1,837.81,2026-06-05,June,Delivered,837.81,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00681,RS020,Home & Kitchen,Home & Kitchen Item 117,1,411.99,2026-06-26,June,Delivered,411.99,Pune Reseller 2,Pune,West,2026-01-23
+ORD00682,RS016,Home & Kitchen,Home & Kitchen Item 23,2,1061.24,2026-06-21,June,Returned,2122.48,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00683,RS008,Ethnic Wear,Ethnic Wear Item 913,1,1029.84,2026-06-21,June,Delivered,1029.84,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00684,RS019,Ethnic Wear,Ethnic Wear Item 614,3,581.98,2026-06-17,June,Pending,1745.94,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00685,RS019,Home & Kitchen,Home & Kitchen Item 88,2,1780.32,2026-06-27,June,Delivered,3560.64,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00686,RS007,Kids Wear,Kids Wear Item 421,3,894.3,2026-06-06,June,Delivered,2682.8999999999996,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00687,RS020,Ethnic Wear,Ethnic Wear Item 271,2,1039.91,2026-06-20,June,Delivered,2079.82,Pune Reseller 2,Pune,West,2026-01-23
+ORD00688,RS006,Home & Kitchen,Home & Kitchen Item 388,1,815.81,2026-06-19,June,Delivered,815.81,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00689,RS013,Ethnic Wear,Ethnic Wear Item 430,1,417.22,2026-06-30,June,Delivered,417.22,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00690,RS005,Home & Kitchen,Home & Kitchen Item 803,3,518.36,2026-06-20,June,Delivered,1555.08,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00691,RS018,Kids Wear,Kids Wear Item 553,1,325.39,2026-06-05,June,Cancelled,325.39,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00692,RS001,Beauty & Personal Care,Beauty & Personal Care Item 896,2,652.67,2026-06-17,June,Delivered,1305.34,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00693,RS002,Home & Kitchen,Home & Kitchen Item 391,4,971.12,2026-06-16,June,Returned,3884.48,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00694,RS012,Kids Wear,Kids Wear Item 436,2,730.91,2026-06-23,June,Delivered,1461.82,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00695,RS005,Western Wear,Western Wear Item 898,3,1076.57,2026-06-03,June,Delivered,3229.71,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00696,RS018,Kids Wear,Kids Wear Item 536,2,371.86,2026-06-26,June,Delivered,743.72,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00697,RS004,Kids Wear,Kids Wear Item 371,1,492.77,2026-06-26,June,Delivered,492.77,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00698,RS004,Ethnic Wear,Ethnic Wear Item 579,1,1115.73,2026-06-28,June,Delivered,1115.73,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00699,RS012,Home & Kitchen,Home & Kitchen Item 803,1,1984.24,2026-06-07,June,Delivered,1984.24,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00700,RS018,Kids Wear,Kids Wear Item 592,2,489.64,2026-06-09,June,Pending,979.28,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00701,RS012,Home & Kitchen,Home & Kitchen Item 766,1,915.63,2026-06-28,June,Delivered,915.63,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00702,RS008,Kids Wear,Kids Wear Item 805,1,703.55,2026-06-07,June,Delivered,703.55,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00703,RS011,Home & Kitchen,Home & Kitchen Item 988,2,1304.25,2026-06-02,June,Delivered,2608.5,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00704,RS021,Ethnic Wear,Ethnic Wear Item 91,1,499.2,2026-06-30,June,Delivered,499.2,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00705,RS003,Western Wear,Western Wear Item 411,2,701.29,2026-06-24,June,Delivered,1402.58,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00706,RS020,Home & Kitchen,Home & Kitchen Item 840,4,714.64,2026-06-02,June,Cancelled,2858.56,Pune Reseller 2,Pune,West,2026-01-23
+ORD00707,RS006,Home & Kitchen,Home & Kitchen Item 531,1,989.15,2026-06-22,June,Cancelled,989.15,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00708,RS010,Western Wear,Western Wear Item 174,1,1093.76,2026-06-23,June,Delivered,1093.76,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00709,RS022,Ethnic Wear,Ethnic Wear Item 283,1,662.18,2026-06-06,June,Delivered,662.18,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00710,RS013,Western Wear,Western Wear Item 721,2,724.39,2026-06-17,June,Delivered,1448.78,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00711,RS003,Beauty & Personal Care,Beauty & Personal Care Item 357,2,506.24,2026-06-18,June,Cancelled,1012.48,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00712,RS012,Beauty & Personal Care,Beauty & Personal Care Item 414,2,328.73,2026-06-07,June,Delivered,657.46,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00713,RS019,Ethnic Wear,Ethnic Wear Item 302,1,591.54,2026-06-18,June,Delivered,591.54,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00714,RS011,Beauty & Personal Care,Beauty & Personal Care Item 813,4,670.91,2026-06-29,June,Delivered,2683.64,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00715,RS019,Western Wear,Western Wear Item 776,1,769.63,2026-06-16,June,Returned,769.63,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00716,RS011,Beauty & Personal Care,Beauty & Personal Care Item 494,1,447.25,2026-06-19,June,Cancelled,447.25,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00717,RS004,Western Wear,Western Wear Item 236,2,712.54,2026-06-08,June,Delivered,1425.08,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00718,RS011,Kids Wear,Kids Wear Item 255,1,478.51,2026-06-23,June,Returned,478.51,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00719,RS010,Ethnic Wear,Ethnic Wear Item 183,3,1140.07,2026-06-03,June,Delivered,3420.21,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00720,RS016,Western Wear,Western Wear Item 700,2,556.64,2026-06-06,June,Cancelled,1113.28,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00721,RS007,Kids Wear,Kids Wear Item 235,2,378.78,2026-06-28,June,Delivered,757.56,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00722,RS007,Beauty & Personal Care,Beauty & Personal Care Item 943,1,692.62,2026-06-25,June,Delivered,692.62,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00723,RS003,Home & Kitchen,Home & Kitchen Item 981,2,1393.16,2026-06-25,June,Cancelled,2786.32,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00724,RS002,Beauty & Personal Care,Beauty & Personal Care Item 919,1,390.28,2026-06-29,June,Pending,390.28,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00725,RS019,Beauty & Personal Care,Beauty & Personal Care Item 408,4,468.02,2026-06-30,June,Delivered,1872.08,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00726,RS008,Home & Kitchen,Home & Kitchen Item 554,1,429.84,2026-06-14,June,Delivered,429.84,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00727,RS002,Kids Wear,Kids Wear Item 124,2,504.92,2026-06-06,June,Delivered,1009.84,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00728,RS023,Kids Wear,Kids Wear Item 595,1,454.17,2026-06-22,June,Delivered,454.17,Pune Reseller 5,Pune,West,2026-01-25
+ORD00729,RS004,Western Wear,Western Wear Item 276,1,931.14,2026-06-18,June,Delivered,931.14,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00730,RS016,Beauty & Personal Care,Beauty & Personal Care Item 718,1,372.01,2026-06-14,June,Delivered,372.01,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00731,RS012,Western Wear,Western Wear Item 590,1,729.56,2026-06-19,June,Delivered,729.56,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00732,RS022,Western Wear,Western Wear Item 877,1,443.88,2026-06-08,June,Delivered,443.88,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00733,RS013,Western Wear,Western Wear Item 181,2,1109.04,2026-06-16,June,Returned,2218.08,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00734,RS014,Kids Wear,Kids Wear Item 324,3,896.12,2026-06-17,June,Delivered,2688.36,Patna Reseller 2,Patna,East,2026-03-21
+ORD00735,RS016,Western Wear,Western Wear Item 168,2,883.03,2026-06-13,June,Delivered,1766.06,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00736,RS002,Western Wear,Western Wear Item 343,3,590.58,2026-06-04,June,Delivered,1771.7400000000002,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00737,RS009,Western Wear,Western Wear Item 422,4,881.33,2026-06-09,June,Delivered,3525.32,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00738,RS004,Western Wear,Western Wear Item 665,2,994.61,2026-06-19,June,Delivered,1989.22,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00739,RS018,Ethnic Wear,Ethnic Wear Item 794,1,1257.34,2026-06-22,June,Delivered,1257.34,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00740,RS015,Beauty & Personal Care,Beauty & Personal Care Item 890,1,396.7,2026-06-21,June,Pending,396.7,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00741,RS006,Home & Kitchen,Home & Kitchen Item 870,1,1870.42,2026-06-20,June,Delivered,1870.42,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00742,RS003,Ethnic Wear,Ethnic Wear Item 274,1,776.99,2026-06-21,June,Delivered,776.99,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00743,RS020,Home & Kitchen,Home & Kitchen Item 766,1,687.25,2026-06-28,June,Cancelled,687.25,Pune Reseller 2,Pune,West,2026-01-23
+ORD00744,RS019,Kids Wear,Kids Wear Item 746,1,541.69,2026-06-28,June,Delivered,541.69,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00745,RS008,Home & Kitchen,Home & Kitchen Item 407,2,1891.79,2026-06-03,June,Delivered,3783.58,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00746,RS004,Ethnic Wear,Ethnic Wear Item 407,1,1429.47,2026-06-02,June,Delivered,1429.47,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00747,RS017,Home & Kitchen,Home & Kitchen Item 954,1,348.85,2026-06-05,June,Delivered,348.85,Patna Reseller 5,Patna,East,2026-02-19
+ORD00748,RS013,Western Wear,Western Wear Item 540,1,584.03,2026-06-21,June,Delivered,584.03,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00749,RS006,Ethnic Wear,Ethnic Wear Item 479,3,1128.9,2026-06-11,June,Cancelled,3386.7000000000003,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00750,RS018,Beauty & Personal Care,Beauty & Personal Care Item 606,1,505.55,2026-06-23,June,Delivered,505.55,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00751,RS020,Kids Wear,Kids Wear Item 655,3,735.79,2026-06-14,June,Delivered,2207.37,Pune Reseller 2,Pune,West,2026-01-23
+ORD00752,RS018,Western Wear,Western Wear Item 316,1,678.81,2026-06-26,June,Delivered,678.81,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00753,RS012,Kids Wear,Kids Wear Item 869,1,350.22,2026-06-17,June,Returned,350.22,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00754,RS005,Western Wear,Western Wear Item 774,1,794.74,2026-06-30,June,Delivered,794.74,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00755,RS016,Western Wear,Western Wear Item 8,2,1076.58,2026-06-20,June,Delivered,2153.16,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00756,RS018,Western Wear,Western Wear Item 733,2,740.15,2026-06-13,June,Delivered,1480.3,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00757,RS021,Western Wear,Western Wear Item 530,1,708.44,2026-06-14,June,Delivered,708.44,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00758,RS020,Home & Kitchen,Home & Kitchen Item 276,1,1431.35,2026-06-24,June,Delivered,1431.35,Pune Reseller 2,Pune,West,2026-01-23
+ORD00759,RS014,Western Wear,Western Wear Item 633,1,414.04,2026-06-04,June,Delivered,414.04,Patna Reseller 2,Patna,East,2026-03-21
+ORD00760,RS015,Western Wear,Western Wear Item 993,1,940.62,2026-06-01,June,Delivered,940.62,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00761,RS018,Ethnic Wear,Ethnic Wear Item 745,1,1468.57,2026-06-05,June,Returned,1468.57,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00762,RS001,Western Wear,Western Wear Item 805,1,492.15,2026-06-11,June,Delivered,492.15,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00763,RS016,Beauty & Personal Care,Beauty & Personal Care Item 769,2,450.39,2026-06-11,June,Delivered,900.78,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00764,RS005,Ethnic Wear,Ethnic Wear Item 918,1,1252.22,2026-06-16,June,Delivered,1252.22,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00765,RS009,Home & Kitchen,Home & Kitchen Item 395,1,1689.85,2026-06-25,June,Returned,1689.85,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00766,RS015,Western Wear,Western Wear Item 534,1,1293.81,2026-06-24,June,Returned,1293.81,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00767,RS022,Beauty & Personal Care,Beauty & Personal Care Item 163,2,456.34,2026-06-10,June,Cancelled,912.68,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00768,RS021,Home & Kitchen,Home & Kitchen Item 654,1,1539.5,2026-06-04,June,Delivered,1539.5,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00769,RS010,Western Wear,Western Wear Item 242,3,1192.14,2026-06-07,June,Pending,3576.42,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00770,RS021,Kids Wear,Kids Wear Item 809,2,258.79,2026-06-19,June,Delivered,517.58,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00771,RS008,Ethnic Wear,Ethnic Wear Item 159,2,445.19,2026-06-16,June,Delivered,890.38,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00772,RS012,Home & Kitchen,Home & Kitchen Item 954,1,646.7,2026-06-22,June,Delivered,646.7,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00773,RS021,Ethnic Wear,Ethnic Wear Item 129,1,790.07,2026-06-18,June,Returned,790.07,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00774,RS016,Western Wear,Western Wear Item 914,2,1281.59,2026-06-25,June,Delivered,2563.18,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00775,RS015,Home & Kitchen,Home & Kitchen Item 921,1,237.44,2026-06-24,June,Delivered,237.44,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00776,RS002,Kids Wear,Kids Wear Item 581,1,533.38,2026-06-23,June,Delivered,533.38,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00777,RS006,Kids Wear,Kids Wear Item 937,1,459.39,2026-06-28,June,Returned,459.39,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00778,RS018,Ethnic Wear,Ethnic Wear Item 376,1,983.25,2026-06-27,June,Delivered,983.25,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00779,RS015,Ethnic Wear,Ethnic Wear Item 635,1,1100.83,2026-06-06,June,Cancelled,1100.83,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00780,RS012,Home & Kitchen,Home & Kitchen Item 839,2,628.82,2026-06-22,June,Pending,1257.64,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00781,RS013,Western Wear,Western Wear Item 331,2,998.06,2026-06-05,June,Delivered,1996.12,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00782,RS014,Home & Kitchen,Home & Kitchen Item 961,1,397.84,2026-06-03,June,Delivered,397.84,Patna Reseller 2,Patna,East,2026-03-21
+ORD00783,RS005,Ethnic Wear,Ethnic Wear Item 585,1,433.4,2026-06-07,June,Delivered,433.4,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00784,RS021,Beauty & Personal Care,Beauty & Personal Care Item 51,1,576.65,2026-06-23,June,Delivered,576.65,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00785,RS012,Western Wear,Western Wear Item 504,1,1030.95,2026-06-30,June,Delivered,1030.95,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00786,RS003,Kids Wear,Kids Wear Item 426,1,664.3,2026-06-24,June,Cancelled,664.3,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00787,RS012,Home & Kitchen,Home & Kitchen Item 73,2,303.94,2026-06-17,June,Delivered,607.88,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00788,RS010,Ethnic Wear,Ethnic Wear Item 545,1,636.49,2026-06-04,June,Returned,636.49,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00789,RS013,Western Wear,Western Wear Item 572,1,848.88,2026-06-21,June,Cancelled,848.88,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00790,RS018,Kids Wear,Kids Wear Item 720,2,317.58,2026-06-12,June,Delivered,635.16,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00791,RS022,Kids Wear,Kids Wear Item 346,2,316.67,2026-06-18,June,Delivered,633.34,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00792,RS022,Ethnic Wear,Ethnic Wear Item 564,1,1497.28,2026-06-12,June,Cancelled,1497.28,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00793,RS011,Beauty & Personal Care,Beauty & Personal Care Item 624,2,417.02,2026-06-27,June,Returned,834.04,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00794,RS008,Kids Wear,Kids Wear Item 369,2,388.05,2026-06-30,June,Returned,776.1,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00795,RS015,Kids Wear,Kids Wear Item 531,2,507.11,2026-06-10,June,Delivered,1014.22,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00796,RS005,Beauty & Personal Care,Beauty & Personal Care Item 323,1,345.2,2026-06-08,June,Delivered,345.2,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00797,RS001,Home & Kitchen,Home & Kitchen Item 570,3,1897.03,2026-06-30,June,Delivered,5691.09,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00798,RS019,Beauty & Personal Care,Beauty & Personal Care Item 272,1,249.56,2026-06-12,June,Delivered,249.56,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00799,RS012,Beauty & Personal Care,Beauty & Personal Care Item 410,1,311.41,2026-06-10,June,Delivered,311.41,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00800,RS019,Beauty & Personal Care,Beauty & Personal Care Item 500,2,626.27,2026-06-26,June,Delivered,1252.54,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00801,RS023,Home & Kitchen,Home & Kitchen Item 749,1,1674.13,2026-06-21,June,Delivered,1674.13,Pune Reseller 5,Pune,West,2026-01-25
+ORD00802,RS019,Western Wear,Western Wear Item 837,3,1090.12,2026-06-11,June,Delivered,3270.3599999999997,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00803,RS014,Kids Wear,Kids Wear Item 870,3,813.09,2026-06-08,June,Returned,2439.27,Patna Reseller 2,Patna,East,2026-03-21
+ORD00804,RS020,Beauty & Personal Care,Beauty & Personal Care Item 43,2,561.03,2026-06-02,June,Delivered,1122.06,Pune Reseller 2,Pune,West,2026-01-23
+ORD00805,RS011,Kids Wear,Kids Wear Item 690,1,346.23,2026-06-08,June,Delivered,346.23,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00806,RS013,Beauty & Personal Care,Beauty & Personal Care Item 297,2,638.35,2026-06-03,June,Delivered,1276.7,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00807,RS013,Ethnic Wear,Ethnic Wear Item 409,1,768.78,2026-06-24,June,Delivered,768.78,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00808,RS009,Ethnic Wear,Ethnic Wear Item 493,2,951.01,2026-06-05,June,Returned,1902.02,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00809,RS018,Western Wear,Western Wear Item 754,2,724.55,2026-06-18,June,Delivered,1449.1,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00810,RS017,Western Wear,Western Wear Item 590,2,417.06,2026-06-11,June,Delivered,834.12,Patna Reseller 5,Patna,East,2026-02-19
+ORD00811,RS003,Ethnic Wear,Ethnic Wear Item 609,1,853.94,2026-06-07,June,Delivered,853.94,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00812,RS021,Ethnic Wear,Ethnic Wear Item 823,4,734.3,2026-06-20,June,Returned,2937.2,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00813,RS015,Home & Kitchen,Home & Kitchen Item 383,3,991.83,2026-06-08,June,Delivered,2975.4900000000002,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00814,RS005,Home & Kitchen,Home & Kitchen Item 636,1,1733.98,2026-06-02,June,Delivered,1733.98,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00815,RS005,Beauty & Personal Care,Beauty & Personal Care Item 313,1,682.09,2026-06-23,June,Returned,682.09,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00816,RS015,Kids Wear,Kids Wear Item 536,2,464.72,2026-06-07,June,Delivered,929.44,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00817,RS009,Kids Wear,Kids Wear Item 19,4,653.98,2026-06-23,June,Delivered,2615.92,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00818,RS013,Kids Wear,Kids Wear Item 206,1,680.29,2026-06-06,June,Delivered,680.29,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00819,RS023,Home & Kitchen,Home & Kitchen Item 677,2,294.55,2026-06-01,June,Delivered,589.1,Pune Reseller 5,Pune,West,2026-01-25
+ORD00820,RS009,Home & Kitchen,Home & Kitchen Item 889,1,1842.16,2026-06-04,June,Delivered,1842.16,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00821,RS021,Western Wear,Western Wear Item 324,1,1279.8,2026-06-23,June,Delivered,1279.8,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00822,RS016,Beauty & Personal Care,Beauty & Personal Care Item 575,1,494.51,2026-06-17,June,Pending,494.51,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00823,RS023,Ethnic Wear,Ethnic Wear Item 763,1,671.13,2026-06-11,June,Delivered,671.13,Pune Reseller 5,Pune,West,2026-01-25
+ORD00824,RS006,Ethnic Wear,Ethnic Wear Item 514,1,1151.74,2026-06-10,June,Delivered,1151.74,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00825,RS009,Home & Kitchen,Home & Kitchen Item 31,3,1325.43,2026-06-29,June,Pending,3976.29,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00826,RS018,Beauty & Personal Care,Beauty & Personal Care Item 90,1,295.63,2026-06-13,June,Delivered,295.63,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00827,RS013,Kids Wear,Kids Wear Item 247,3,689.7,2026-06-22,June,Delivered,2069.1000000000004,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00828,RS019,Ethnic Wear,Ethnic Wear Item 135,3,1466.59,2026-06-11,June,Delivered,4399.7699999999995,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00829,RS007,Home & Kitchen,Home & Kitchen Item 317,2,1244.86,2026-06-07,June,Cancelled,2489.72,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00830,RS023,Home & Kitchen,Home & Kitchen Item 149,1,1141.85,2026-06-30,June,Pending,1141.85,Pune Reseller 5,Pune,West,2026-01-25
+ORD00831,RS021,Beauty & Personal Care,Beauty & Personal Care Item 737,1,745.12,2026-06-18,June,Delivered,745.12,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00832,RS004,Western Wear,Western Wear Item 902,1,1146.55,2026-06-01,June,Returned,1146.55,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00833,RS014,Beauty & Personal Care,Beauty & Personal Care Item 956,2,346.18,2026-06-27,June,Cancelled,692.36,Patna Reseller 2,Patna,East,2026-03-21
+ORD00834,RS009,Ethnic Wear,Ethnic Wear Item 627,1,605.73,2026-06-01,June,Returned,605.73,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00835,RS020,Western Wear,Western Wear Item 27,1,887.69,2026-06-08,June,Delivered,887.69,Pune Reseller 2,Pune,West,2026-01-23
+ORD00836,RS012,Ethnic Wear,Ethnic Wear Item 730,1,1256.81,2026-06-28,June,Delivered,1256.81,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00837,RS021,Western Wear,Western Wear Item 232,1,1158.52,2026-06-05,June,Delivered,1158.52,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00838,RS002,Kids Wear,Kids Wear Item 688,3,878.73,2026-06-14,June,Delivered,2636.19,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00839,RS007,Home & Kitchen,Home & Kitchen Item 502,3,318.05,2026-06-15,June,Cancelled,954.1500000000001,Bengaluru Reseller 1,Bengaluru,South,2026-03-03
+ORD00840,RS023,Western Wear,Western Wear Item 623,1,783.67,2026-06-13,June,Returned,783.67,Pune Reseller 5,Pune,West,2026-01-25
+ORD00841,RS013,Home & Kitchen,Home & Kitchen Item 538,4,908.47,2026-06-19,June,Delivered,3633.88,Kolkata Reseller 1,Kolkata,East,2026-03-07
+ORD00842,RS021,Beauty & Personal Care,Beauty & Personal Care Item 899,1,660.5,2026-06-15,June,Delivered,660.5,Ahmedabad Reseller 3,Ahmedabad,West,2026-02-11
+ORD00843,RS002,Beauty & Personal Care,Beauty & Personal Care Item 397,1,308.72,2026-06-24,June,Delivered,308.72,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00844,RS017,Home & Kitchen,Home & Kitchen Item 312,1,1931.67,2026-06-15,June,Delivered,1931.67,Patna Reseller 5,Patna,East,2026-02-19
+ORD00845,RS010,Kids Wear,Kids Wear Item 926,2,523.6,2026-06-02,June,Delivered,1047.2,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00846,RS005,Kids Wear,Kids Wear Item 798,1,668.97,2026-06-17,June,Delivered,668.97,Jaipur Reseller 5,Jaipur,North,2026-03-04
+ORD00847,RS019,Beauty & Personal Care,Beauty & Personal Care Item 26,1,601.47,2026-06-14,June,Delivered,601.47,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00848,RS006,Kids Wear,Kids Wear Item 257,3,831.8,2026-06-29,June,Delivered,2495.3999999999996,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00849,RS011,Home & Kitchen,Home & Kitchen Item 94,2,1831.89,2026-06-23,June,Returned,3663.78,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00850,RS004,Home & Kitchen,Home & Kitchen Item 811,1,1340.33,2026-06-23,June,Delivered,1340.33,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00851,RS017,Home & Kitchen,Home & Kitchen Item 935,2,486.82,2026-06-02,June,Returned,973.64,Patna Reseller 5,Patna,East,2026-02-19
+ORD00852,RS011,Kids Wear,Kids Wear Item 788,1,677.69,2026-06-28,June,Delivered,677.69,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00853,RS023,Ethnic Wear,Ethnic Wear Item 186,2,737.87,2026-06-15,June,Delivered,1475.74,Pune Reseller 5,Pune,West,2026-01-25
+ORD00854,RS004,Beauty & Personal Care,Beauty & Personal Care Item 470,1,773.28,2026-06-25,June,Delivered,773.28,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00855,RS016,Beauty & Personal Care,Beauty & Personal Care Item 223,1,502.28,2026-06-29,June,Delivered,502.28,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00856,RS019,Home & Kitchen,Home & Kitchen Item 251,1,1015.73,2026-06-20,June,Delivered,1015.73,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00857,RS018,Western Wear,Western Wear Item 152,3,946.2,2026-06-07,June,Delivered,2838.6000000000004,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00858,RS002,Home & Kitchen,Home & Kitchen Item 618,3,265.1,2026-06-22,June,Delivered,795.3000000000001,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00859,RS010,Western Wear,Western Wear Item 292,1,432.32,2026-06-06,June,Delivered,432.32,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00860,RS020,Home & Kitchen,Home & Kitchen Item 467,2,1458.72,2026-06-18,June,Delivered,2917.44,Pune Reseller 2,Pune,West,2026-01-23
+ORD00861,RS019,Western Wear,Western Wear Item 389,2,383.05,2026-06-11,June,Delivered,766.1,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00862,RS003,Home & Kitchen,Home & Kitchen Item 712,1,1716.96,2026-06-16,June,Delivered,1716.96,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00863,RS009,Western Wear,Western Wear Item 112,1,742.07,2026-06-07,June,Delivered,742.07,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00864,RS019,Home & Kitchen,Home & Kitchen Item 620,4,1331.16,2026-06-16,June,Returned,5324.64,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00865,RS023,Western Wear,Western Wear Item 639,1,927.4,2026-06-17,June,Delivered,927.4,Pune Reseller 5,Pune,West,2026-01-25
+ORD00866,RS012,Beauty & Personal Care,Beauty & Personal Care Item 505,1,548.29,2026-06-24,June,Delivered,548.29,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00867,RS006,Beauty & Personal Care,Beauty & Personal Care Item 25,1,300.27,2026-06-07,June,Delivered,300.27,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00868,RS015,Home & Kitchen,Home & Kitchen Item 425,3,411.27,2026-06-26,June,Delivered,1233.81,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00869,RS014,Ethnic Wear,Ethnic Wear Item 207,3,783.62,2026-06-07,June,Delivered,2350.86,Patna Reseller 2,Patna,East,2026-03-21
+ORD00870,RS023,Western Wear,Western Wear Item 786,1,1099.69,2026-06-17,June,Delivered,1099.69,Pune Reseller 5,Pune,West,2026-01-25
+ORD00871,RS001,Ethnic Wear,Ethnic Wear Item 30,1,765.61,2026-06-19,June,Delivered,765.61,Delhi Reseller 1,Delhi,North,2026-03-04
+ORD00872,RS006,Western Wear,Western Wear Item 817,3,1141.13,2026-06-16,June,Cancelled,3423.3900000000003,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00873,RS002,Home & Kitchen,Home & Kitchen Item 918,2,1065.69,2026-06-29,June,Cancelled,2131.38,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00874,RS011,Kids Wear,Kids Wear Item 307,3,778.21,2026-06-02,June,Returned,2334.63,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00875,RS019,Home & Kitchen,Home & Kitchen Item 340,1,766.91,2026-06-07,June,Delivered,766.91,Mumbai Reseller 1,Mumbai,West,2026-01-25
+ORD00876,RS012,Ethnic Wear,Ethnic Wear Item 642,3,563.24,2026-06-11,June,Pending,1689.72,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00877,RS018,Beauty & Personal Care,Beauty & Personal Care Item 802,1,520.14,2026-06-20,June,Delivered,520.14,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00878,RS010,Home & Kitchen,Home & Kitchen Item 899,1,765.1,2026-06-14,June,Delivered,765.1,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00879,RS008,Western Wear,Western Wear Item 115,1,1136.98,2026-06-17,June,Delivered,1136.98,Chennai Reseller 2,Chennai,South,2026-03-14
+ORD00880,RS012,Home & Kitchen,Home & Kitchen Item 819,3,1599.02,2026-06-15,June,Delivered,4797.0599999999995,Hyderabad Reseller 6,Hyderabad,South,2026-03-01
+ORD00881,RS016,Beauty & Personal Care,Beauty & Personal Care Item 537,1,249.15,2026-06-16,June,Returned,249.15,Kolkata Reseller 4,Kolkata,East,2026-02-08
+ORD00882,RS010,Home & Kitchen,Home & Kitchen Item 529,3,456.93,2026-06-27,June,Pending,1370.79,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00883,RS022,Beauty & Personal Care,Beauty & Personal Care Item 535,1,282.37,2026-06-13,June,Returned,282.37,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00884,RS004,Ethnic Wear,Ethnic Wear Item 342,2,1424.57,2026-06-20,June,Cancelled,2849.14,Delhi Reseller 4,Delhi,North,2026-01-05
+ORD00885,RS015,Beauty & Personal Care,Beauty & Personal Care Item 592,2,216.02,2026-06-24,June,Delivered,432.04,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00886,RS010,Home & Kitchen,Home & Kitchen Item 327,1,576.72,2026-06-10,June,Delivered,576.72,Bengaluru Reseller 4,Bengaluru,South,2026-01-07
+ORD00887,RS015,Home & Kitchen,Home & Kitchen Item 638,1,689.78,2026-06-04,June,Delivered,689.78,Bhubaneswar Reseller 3,Bhubaneswar,East,2026-03-18
+ORD00888,RS018,Kids Wear,Kids Wear Item 966,1,383.28,2026-06-11,June,Delivered,383.28,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00889,RS023,Home & Kitchen,Home & Kitchen Item 347,1,1232.35,2026-06-10,June,Delivered,1232.35,Pune Reseller 5,Pune,West,2026-01-25
+ORD00890,RS018,Kids Wear,Kids Wear Item 393,1,333.55,2026-06-22,June,Delivered,333.55,Bhubaneswar Reseller 6,Bhubaneswar,East,2026-02-26
+ORD00891,RS002,Ethnic Wear,Ethnic Wear Item 857,2,830.11,2026-06-29,June,Delivered,1660.22,Jaipur Reseller 2,Jaipur,North,2026-01-24
+ORD00892,RS023,Home & Kitchen,Home & Kitchen Item 777,1,1308.37,2026-06-27,June,Delivered,1308.37,Pune Reseller 5,Pune,West,2026-01-25
+ORD00893,RS022,Home & Kitchen,Home & Kitchen Item 135,3,340.38,2026-06-25,June,Delivered,1021.14,Mumbai Reseller 4,Mumbai,West,2026-02-05
+ORD00894,RS003,Home & Kitchen,Home & Kitchen Item 660,1,1854.44,2026-06-15,June,Delivered,1854.44,Lucknow Reseller 3,Lucknow,North,2026-02-08
+ORD00895,RS023,Home & Kitchen,Home & Kitchen Item 632,4,1045.98,2026-06-05,June,Cancelled,4183.92,Pune Reseller 5,Pune,West,2026-01-25
+ORD00896,RS009,Beauty & Personal Care,Beauty & Personal Care Item 882,2,403.85,2026-06-22,June,Delivered,807.7,Hyderabad Reseller 3,Hyderabad,South,2026-01-01
+ORD00897,RS011,Kids Wear,Kids Wear Item 867,1,268.67,2026-06-12,June,Delivered,268.67,Chennai Reseller 5,Chennai,South,2026-01-17
+ORD00898,RS006,Western Wear,Western Wear Item 838,2,680.18,2026-06-17,June,Delivered,1360.36,Lucknow Reseller 6,Lucknow,North,2026-03-24
+ORD00899,RS023,Home & Kitchen,Home & Kitchen Item 473,2,785.57,2026-06-26,June,Delivered,1571.14,Pune Reseller 5,Pune,West,2026-01-25
+ORD00900,RS013,Kids Wear,Kids Wear Item 394,1,404.07,2026-06-06,June,Pending,404.07,Kolkata Reseller 1,Kolkata,East,2026-03-07

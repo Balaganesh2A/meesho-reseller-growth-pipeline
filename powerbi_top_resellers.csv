@@ -1,0 +1,11 @@
+reseller_id,reseller_name,region,revenue,order_count
+RS019,Mumbai Reseller 1,West,75295.09,52
+RS022,Mumbai Reseller 4,West,73882.33,50
+RS012,Hyderabad Reseller 6,South,69936.46,47
+RS006,Lucknow Reseller 6,North,64238.97,37
+RS005,Jaipur Reseller 5,North,61825.020000000004,46
+RS023,Pune Reseller 5,West,61747.41,49
+RS021,Ahmedabad Reseller 3,West,61342.88,45
+RS020,Pune Reseller 2,West,60838.62,36
+RS018,Bhubaneswar Reseller 6,East,60038.77,48
+RS016,Kolkata Reseller 4,East,57798.409999999996,37
