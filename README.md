@@ -7,6 +7,8 @@ categories moved enough to matter, which resellers are inactive, and which regio
 pulling their weight. It then drafts stakeholder updates that a human must approve, and it
 never invents a number.
 
+**Dataset note:** This is an offline portfolio project using a synthetic, seeded dataset of 900 orders and 24 resellers covering April–June 2026. It does not represent actual Meesho business performance.
+
 | Part | What it does | Main files |
 |---|---|---|
 | 1 — SQL Business Query Engine | Generates the seeded dataset and answers five business questions in SQL | `data/generate_dataset.py`, `part1_sql/queries.sql`, `part1_sql/output/*.csv` |
