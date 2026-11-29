@@ -9,6 +9,10 @@ never invents a number.
 
 **Dataset note:** This is an offline portfolio project using a synthetic, seeded dataset of 900 orders and 24 resellers covering April–June 2026. It does not represent actual Meesho business performance.
 
+## Power BI Dashboard Preview
+
+![Meesho Reseller Growth Dashboard](powerbi_dashboard_preview.png)
+
 | Part | What it does | Main files |
 |---|---|---|
 | 1 — SQL Business Query Engine | Generates the seeded dataset and answers five business questions in SQL | `data/generate_dataset.py`, `part1_sql/queries.sql`, `part1_sql/output/*.csv` |
@@ -209,4 +213,50 @@ Developed an interactive Power BI dashboard to analyze reseller performance and 
 
 ### Dataset Information
 
+
+## Enhanced Power BI Dashboard
+
+An interactive Power BI dashboard was developed to analyze reseller performance, order trends, category performance and regional distribution.
+
+### Dashboard Features
+
+- 8 KPI cards covering total order value, total orders, total resellers, delivered orders, average order value and three business insights.
+- Monthly order-value comparison for April, May and June 2026.
+- Regional order-value analysis.
+- Category-wise performance comparison.
+- Order status distribution.
+- Top 5 reseller performance analysis.
+- Interactive Month, Region and Category slicers.
+- DAX measures for monthly and category-level comparisons.
+
+### Business Insights
+
+- Total order value: 1.26M across all order statuses.
+- Total orders: 900.
+- Total resellers: 24.
+- Delivered orders: 638.
+- May-to-June order-value change: -10.47%.
+- Home & Kitchen order-value growth: 42.59%.
+- Ethnic Wear order-value decline: 58.74%.
+
+### Data Quality Assessment
+
+SQL-based data quality checks were performed on 900 order records and 24 reseller records.
+
+Checks included:
+- Missing-value validation.
+- Duplicate ID detection.
+- Quantity and unit-price validation.
+- Order-date validation.
+- Category consistency checks.
+- Order-to-reseller relationship validation.
+- Reseller activity analysis.
+
+See [`data_quality_report.md`](data_quality_report.md) for the complete methodology, SQL queries and results.
+
+### Dataset Disclaimer
+
+This is an offline portfolio project using a synthetic, seeded dataset of 900 orders and 24 resellers covering April–June 2026. It does not represent actual Meesho business performance.
+
+Order value is calculated as quantity × unit price across all order statuses. It should not be interpreted as net revenue, delivered revenue or profit.
 This project uses a synthetic dataset containing 900 order records across 24 resellers. It is intended for portfolio demonstration and does not represent actual Meesho business transactions.
