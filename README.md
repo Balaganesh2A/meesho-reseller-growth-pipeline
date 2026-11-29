@@ -180,3 +180,31 @@ The pytest documentation (docs.pytest.org) was used for the test suite, a third-
    - **Why:** this satisfies the brief's "exactly 3 entries in `flagged_categories` with `drafted = true`".
    - **The alternative reading:** suppressed categories would also be listed in `flagged_categories`, with `drafted: false`.
 4. **Development artifacts.** `__pycache__/` and `.pytest_cache/` don't need to be submitted, and `.gitignore` already excludes them.
+## Power BI Dashboard
+
+Developed an interactive Power BI dashboard to analyze reseller performance and order trends.
+
+### Dashboard Preview
+
+![Meesho Power BI Dashboard](powerbi_dashboard_preview.png)
+
+### Dashboard Features
+
+- KPI cards: Total Order Value, Total Orders, Total Resellers, Delivered Orders, and Average Order Value.
+- Monthly order-value trend analysis.
+- Region-wise order-value comparison.
+- Category-wise performance analysis.
+- Top 5 reseller performance.
+- Order status distribution.
+- Interactive slicers for Month, Region, and Category.
+
+### Project Files
+
+- [Power BI Dashboard (.pbix)](Meesho_Reseller_Growth_Dashboard.pbix)
+- [Power BI Analysis Workbook](Meesho_PowerBI_Analysis_Pack.xlsx)
+- [Power BI Quick Start Guide](POWER_BI_QUICK_START.md)
+- [Verified Business Findings](VERIFIED_BUSINESS_FINDINGS.md)
+
+### Dataset Information
+
+This project uses a synthetic dataset containing 900 order records across 24 resellers. It is intended for portfolio demonstration and does not represent actual Meesho business transactions.
